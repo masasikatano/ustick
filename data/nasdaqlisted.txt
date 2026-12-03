@@ -159,6 +159,7 @@ AGCC|Agencia Comercial Spirits Ltd - Class A Ordinary Share|S|N|N|100|N|N
 AGEM|abrdn Emerging Markets Dividend Active ETF|G|N|N|100|Y|N
 AGEN|Agenus Inc. - Common Stock|S|N|N|100|N|N
 AGGA|EA Astoria Beacon Dynamic Core US Fixed Income ETF|G|N|N|100|Y|N
+AGII|REX AI Growth & Income ETF|G|N|N|100|Y|N
 AGIO|Agios Pharmaceuticals, Inc. - Common Stock|Q|N|N|100|N|N
 AGIX|KraneShares Public-Private AI & Technology ETF|G|N|N|100|Y|N
 AGLT|Agility Robotics, Inc. - Ordinary Shares|G|N|N|100|N|N
@@ -177,6 +178,7 @@ AGNG|Global X Aging Population ETF|G|N|N|100|Y|N
 AGNT|AGNT, Inc. - Common Stock|G|N|N|100|N|N
 AGPU|Axe Compute Inc. - Common Stock|S|N|N|100|N|N
 AGRZ|Agroz Inc. - Class A Ordinary Shares|S|N|H|100|N|N
+AGXI|Ace Green Holdings, Inc. - Common stock|G|N|N|100|N|N
 AGYS|Agilysys, Inc. - Common Stock|Q|N|N|100|N|N
 AGZD|WisdomTree Interest Rate Hedged U.S. Aggregate Bond Fund|G|N|N|100|Y|N
 AHCO|AdaptHealth Corp.  - Common Stock|S|N|N|100|N|N
@@ -1049,6 +1051,7 @@ CGCFU|Cartesian Growth Corporation IV - Units|G|N|N|100|N|N
 CGCFW|Cartesian Growth Corporation IV - Warrants|G|N|N|100|N|N
 CGEM|Cullinan Therapeutics, Inc. - Common Stock|Q|N|N|100|N|N
 CGEN|Compugen Ltd. - Ordinary Shares|S|N|N|100|N|N
+CGII|REX Crypto Growth & Income ETF|G|N|N|100|Y|N
 CGNT|Cognyte Software Ltd. - Ordinary Shares|Q|N|N|100|N|N
 CGNX|Cognex Corporation - Common Stock|Q|N|N|100|N|N
 CGO|Calamos Global Total Return Fund - Closed End Fund|Q|N|N|100|N|N
@@ -1253,7 +1256,6 @@ CRMG|Leverage Shares 2X Long CRM Daily ETF|G|N|N|100|Y|N
 CRML|Critical Metals Corp. - Ordinary Shares|G|N|N|100|N|N
 CRMLW|Critical Metals Corp. - Warrants|S|N|N|100|N|N
 CRMN|Skyline Builders Group Holding Limited - Class A Ordinary Shares|S|N|N|100|N|N
-CRMT|America's Car-Mart, Inc. - Common Stock|Q|N|N|100|N|N
 CRNC|Cerence Inc. - Common Stock|Q|N|N|100|N|N
 CRNT|Ceragon Networks Ltd. - Ordinary Shares|Q|N|N|100|N|N
 CROB|Defiance China Robotics ETF|G|N|N|100|Y|N
@@ -1479,7 +1481,6 @@ DSACU|Daedalus Special Acquisition Corp. - Unit|G|N|N|100|N|N
 DSACW|Daedalus Special Acquisition Corp. - Warrant|G|N|N|100|N|N
 DSC|DSC Holdings Ltd. - American Depositary Shares|G|N|N|100|N|N
 DSGN|Design Therapeutics, Inc. - Common Stock|Q|N|N|100|N|N
-DSGR|Distribution Solutions Group, Inc. - Common Stock|Q|N|N|100|N|N
 DSGX|The Descartes Systems Group Inc. - Common Stock|Q|N|N|100|N|N
 DSP|Viant Technology Inc. - common stock|Q|N|N|100|N|N
 DSWL|Deswell Industries, Inc. - Common Shares|G|N|N|100|N|N
@@ -1840,6 +1841,7 @@ FIGR|Figure Technology Solutions, Inc. - Class A Common Stock|Q|N|N|100|N|N
 FIGX|FIGX Capital Acquisition Corp. - Class A ordinary share|G|N|N|100|N|N
 FIGXU|FIGX Capital Acquisition Corp. - Units|G|N|N|100|N|N
 FIGXW|FIGX Capital Acquisition Corp. - one-half of one redeemable warrant.|G|N|N|100|N|N
+FII|REX FANG & Innovation Growth & Income ETF|G|N|N|100|Y|N
 FIMU|Fidelity Intermediate Municipal Income ETF|G|N|N|100|Y|N
 FINW|FinWise Bancorp - Common Stock|G|N|N|100|N|N
 FINX|Global X FinTech ETF|G|N|N|100|Y|N
@@ -2174,7 +2176,6 @@ GPRO|GoPro, Inc. - Class A Common Stock|Q|N|N|100|N|N
 GPT|Intelligent Alpha Atlas ETF|G|N|N|100|Y|N
 GQQQ|Astoria US Quality Growth Kings ETF|G|N|N|100|Y|N
 GRAB|Grab Holdings Limited - Class A Ordinary Shares|Q|N|N|100|N|N
-GRABW|Grab Holdings Limited - Warrant|Q|N|N|100|N|N
 GRAG|Leverage Shares 2X Long GRAB Daily ETF|G|N|N|100|Y|N
 GRAL|GRAIL, Inc. - Common Stock|Q|N|N|100|N|N
 GRAN|Grande Group Limited - Class A Ordinary Shares|S|N|N|100|N|N
@@ -3388,6 +3389,7 @@ NCT|Intercont (Cayman) Limited - Class A Ordinary shares|S|N|N|100|N|N
 NCTY|The9 Limited - American Depository Shares|S|N|N|100|N|N
 NDAA|Ned Davis Research 360 Dynamic Allocation ETF|G|N|N|100|Y|N
 NDAQ|Nasdaq, Inc. - Common Stock|Q|N|N|100|N|N
+NDII|REX Nasdaq-100 Growth & Income ETF|G|N|N|100|Y|N
 NDLS|Noodles & Company - Class A Common Stock|Q|N|N|100|N|N
 NDRA|ENDRA Life Sciences Inc. - Common Stock|S|N|N|100|N|N
 NDSN|Nordson Corporation - Common Stock|Q|N|N|40|N|N
@@ -3446,6 +3448,7 @@ NKLR|Terra Innovatum Global N.V. - Ordinary shares|G|N|N|100|N|N
 NKSH|National Bankshares, Inc. - Common Stock|S|N|N|100|N|N
 NKTR|Nektar Therapeutics - Common Stock|S|N|N|100|N|N
 NKTX|Nkarta, Inc. - Common Stock|Q|N|N|100|N|N
+NLST|Netlist, Inc. - Common Stock|Q|N|N|100|N|N
 NMAD|Nomad Power Solutions, Inc. - Common Stock|S|N|N|100|N|N
 NMFC|New Mountain Finance Corporation - Common Stock|Q|N|N|100|N|N
 NMFCZ|New Mountain Finance Corporation - 8.250% Notes due 2028|G|N|N|100|N|N
@@ -4014,7 +4017,6 @@ PSIG|PS International Group Ltd. - Ordinary Shares|S|N|N|100|N|N
 PSIX|Power Solutions International, Inc. - Common Stock|S|N|N|100|N|N
 PSL|Invesco Dorsey Wright Consumer Staples Momentum ETF|G|N|N|100|Y|N
 PSMT|PriceSmart, Inc. - Common Stock|Q|N|N|100|N|N
-PSNL|Personalis, Inc. - Common Stock|G|N|N|100|N|N
 PSNY|Polestar Automotive Holding UK Limited - Class A ADS|G|N|N|100|N|N
 PSNYW|Polestar Automotive Holding UK Limited - Class C-1 ADS (ADW)|G|N|N|100|N|N
 PSQL|Pasqal Holding SA - Ordinary Shares|G|N|N|100|N|N
@@ -4163,6 +4165,7 @@ QYLG|Global X Nasdaq 100 Covered Call & Growth ETF|G|N|N|100|Y|N
 RAA|SMI 3Fourteen REAL Asset Allocation ETF|G|N|N|100|Y|N
 RACC|Research Alliance Corporation III - Class A Ordinary Shares|S|N|N|100|N|N
 RACD|Research Alliance Corporation IV - Class A Ordinary Shares|S|N|N|100|N|N
+RACV|Research Alliance Corporation V - Ordinary Shares|S|N|N|100|N|N
 RADD|AB US Research Advanced ETF|G|N|N|100|Y|N
 RADX|Radiopharm Theranostics Limited - American Depositary Shares|S|N|N|100|N|N
 RAIL|Freightcar America, Inc. - Common Stock|Q|N|N|100|N|N
@@ -5604,4 +5607,4 @@ ZXZZT|NASDAQ TEST STOCK|G|Y|N|100|N|N
 ZYBT|Zhengye Biotechnology Holding Limited - Class A Ordinary Shares|S|N|N|100|N|N
 ZYME|Zymeworks Inc. - Common Stock|Q|N|N|100|N|N
 ZYN|PTL LTD - Class A Ordinary Shares|S|N|N|100|N|N
-File Creation Time: 1201202621:33|||||||
+File Creation Time: 1202202618:01|||||||
