@@ -785,8 +785,8 @@ BRBI|BRBI BR Partners S.A. - ADSs|S|N|N|100|N|N
 BRCB|Black Rock Coffee Bar, Inc. - Class A Common Stock|G|N|N|100|N|N
 BREM|iShares Emerging Markets Bond Active ETF|G|N|N|100|Y|N
 BRES|Burney U.S. Equity Select ETF|G|N|N|100|Y|N
-BREZ|Breeze Acquisition Corp. II - Ordinary Shares|G|N|N|100|N|N
-BREZR|Breeze Acquisition Corp. II - Rights|G|N|N|100|N|N
+BREZ|Breeze Acquisition Corp. II - Ordinary Shares|G|N|E|100|N|N
+BREZR|Breeze Acquisition Corp. II - Rights|G|N|E|100|N|N
 BRFH|Barfresh Food Group Inc. - Common Stock|S|N|D|100|N|N
 BRHY|iShares High Yield Active ETF|G|N|N|100|Y|N
 BRID|Bridgford Foods Corporation - Common Stock|G|N|N|100|N|N
@@ -905,7 +905,6 @@ BZ|KANZHUN LIMITED - American Depository Shares|Q|N|N|100|N|N
 BZAI|Blaize Holdings, Inc. - Common Stock|G|N|D|100|N|N
 BZAIW|Blaize Holdings, Inc. - Warrant|S|N|N|100|N|N
 BZFD|BuzzFeed, Inc. - Class A Common Stock|S|N|N|100|N|N
-BZFDW|BuzzFeed, Inc. - Warrant|S|N|N|100|N|N
 BZUN|Baozun Inc. - American Depositary Shares|Q|N|N|100|N|N
 CAAS|China Automotive Systems, Inc. - Ordinary Share|S|N|N|100|N|N
 CABA|Cabaletta Bio, Inc. - Common Stock|Q|N|N|100|N|N
@@ -1020,7 +1019,7 @@ CEFA|Global X S&P Catholic Values Developed ex-U.S. ETF|G|N|N|100|Y|N
 CEG|Constellation Energy Corporation - Common Stock When-Issued|Q|N|N|40|N|N
 CELC|Celcuity Inc. - Common Stock|S|N|N|100|N|N
 CELH|Celsius Holdings, Inc. - Common Stock|S|N|N|100|N|N
-CELU|Celularity Inc. - Class A Common Stock|S|N|N|100|N|N
+CELU|Celularity Inc. - Class A Common Stock|S|N|E|100|N|N
 CELZ|Creative Medical Technology Holdings, Inc. - Common Stock|S|N|D|100|N|N
 CENN|Cenntro Inc. - Common Stock|S|N|N|100|N|N
 CENT|Central Garden & Pet Company - Common Stock|Q|N|N|100|N|N
@@ -1110,7 +1109,6 @@ CIGL|Concorde International Group Ltd - Class A Ordinary Shares|S|N|D|100|N|N
 CIIT|Tianci International, Inc. - Common Stock|S|N|N|100|N|N
 CINF|Cincinnati Financial Corporation - Common Stock|Q|N|N|100|N|N
 CING|Cingulate Inc. - Common Stock|S|N|N|100|N|N
-CINGW|Cingulate Inc. - Warrants|S|N|N|100|N|N
 CIRC|Circle8 Group, Inc. - Common Stock|G|N|D|100|N|N
 CISO|CISO Global, Inc. - Common Stock|S|N|D|100|N|N
 CISS|C3is Inc. - Common Stock|S|N|N|100|N|N
@@ -1589,6 +1587,8 @@ ELOG|Eastern International Ltd. - Ordinary Shares|S|N|D|100|N|N
 ELOL|Leverage Shares 100% TSLA AND 100% SPCX Daily ETF|G|N|N|100|Y|N
 ELOX|Eloxx Pharmaceuticals, Inc. - Common Stock|S|N|N|100|N|N
 ELPW|Elong Power Holding Limited - Class A Ordinary Shares|S|N|N|100|N|N
+ELRY|Elroy Air, Inc. - Common Stock|G|N|N|100|N|N
+ELRYW|Elroy Air, Inc. - Warrant|S|N|N|100|N|N
 ELTK|Eltek Ltd. - Ordinary Shares|S|N|N|100|N|N
 ELTX|Elicio Therapeutics, Inc. - Common Stock|S|N|N|100|N|N
 ELUT|Elutia, Inc. - Class A Common Stock|S|N|D|100|N|N
@@ -2614,16 +2614,13 @@ IPHXW|Inflection Point Acquisition Corp. VIII - Warrant|G|N|N|100|N|N
 IPKW|Invesco International BuyBack Achievers ETF|G|N|N|100|Y|N
 IPM|Intelligent Protection Management Corp.  - Common Stock|S|N|N|100|N|N
 IPSC|Century Therapeutics, Inc. - Common Stock|S|N|N|100|N|N
-IPST|IP Strategy Holdings, Inc. - Common Stock|S|N|N|100|N|N
+IPST|IP Strategy Holdings, Inc. - Common Stock|S|N|E|100|N|N
 IPVV|InterPrivate Investment Partners V, Inc. - Class A Ordinary Shares|G|N|N|100|N|N
 IPVVU|InterPrivate Investment Partners V, Inc. - Units|G|N|N|100|N|N
 IPVVW|InterPrivate Investment Partners V, Inc. - Warrants|G|N|N|100|N|N
 IPW|iPower Inc. - Common Stock|S|N|N|100|N|N
 IPWR|Ideal Power Inc. - Common Stock|S|N|N|100|N|N
 IPX|IperionX Limited - American Depositary Share|S|N|N|100|N|N
-IPXG|Inection Point Acquisition Corp. VII  - Class A Ordinary Shares|G|N|N|100|N|N
-IPXGU|Inection Point Acquisition Corp. VII  - Unit|G|N|N|100|N|N
-IPXGW|Inection Point Acquisition Corp. VII  - Warrant|G|N|N|100|N|N
 IQ|iQIYI, Inc. - American Depositary Shares|Q|N|N|100|N|N
 IQGR|Astoria International Quality Growth Kings ETF|G|N|N|100|Y|N
 IQMX|IQM Quantum Computers Oyj - American Depositary Shares|Q|N|N|100|N|N
@@ -2631,7 +2628,7 @@ IQMXW|IQM Quantum Computers Oyj - Warrants to purchase American Depositary Share
 IQQ|iShares Nasdaq 100 ETF|G|N|N|100|Y|N
 IQQI|IncomeQ Nasdaq-100 Premium Income ETF|G|N|N|100|Y|N
 IQQQ|ProShares Nasdaq-100 High Income ETF|G|N|N|100|Y|N
-IQST|iQSTEL Inc. - Common Stock|S|N|N|100|N|N
+IQST|iQSTEL Inc. - Common Stock|S|N|D|100|N|N
 IRD|Opus Genetics, Inc. - Common Stock|S|N|N|100|N|N
 IRDM|Iridium Communications Inc - Common Stock|Q|N|N|100|N|N
 IREG|Leverage Shares 2X Long IREN Daily ETF|G|N|N|100|Y|N
@@ -2963,7 +2960,7 @@ LNTH|Lantheus Holdings, Inc. - Common Stock|G|N|N|100|N|N
 LNZA|LanzaTech Global, Inc. - Common Stock|S|N|N|100|N|N
 LNZAW|LanzaTech Global, Inc. - Warrant|S|N|N|100|N|N
 LOAN|Manhattan Bridge Capital, Inc - Common Stock|S|N|N|100|N|N
-LOBO|LOBO TECHNOLOGIES LTD. - Class A Ordinary Shares|S|N|D|100|N|N
+LOBO|LOBO TECHNOLOGIES LTD. - Class A Ordinary Shares|S|N|N|100|N|N
 LOCO|El Pollo Loco Holdings, Inc. - Common Stock|Q|N|N|100|N|N
 LOGI|Logitech International S.A. - Registered Shares|Q|N|N|100|N|N
 LOGO|Alpha Brands Consumption Leaders ETF|G|N|N|100|Y|N
@@ -3155,7 +3152,7 @@ MGRC|McGrath RentCorp - Common Stock|Q|N|N|100|N|N
 MGRT|Mega Fortune Company Limited - Ordinary Shares|S|N|N|100|N|N
 MGRX|Mangoceuticals, Inc. - Common Stock|S|N|D|100|N|N
 MGTX|MeiraGTx Holdings plc - Ordinary Shares|Q|N|N|100|N|N
-MGX|Metagenomi Therapeutics, Inc. - Common Stock|Q|N|N|100|N|N
+MGX|Metagenomi Therapeutics, Inc. - Common Stock|Q|N|D|100|N|N
 MGYR|Magyar Bancorp, Inc. - Common Stock|G|N|N|100|N|N
 MIAC|Meridian3 Industrials Acquisition Corp - Class A Ordinary Shares|G|N|N|100|N|N
 MIACU|Meridian3 Industrials Acquisition Corp - Units|G|N|N|100|N|N
@@ -3264,7 +3261,7 @@ MSFU|Direxion Daily MSFT Bull 2X ETF|G|N|N|100|Y|N
 MSGM|Motorsport Games Inc. - Class A Common Stock|S|N|N|100|N|N
 MSLE|Satellos Bioscience Inc. - Common Stock|G|N|N|100|N|N
 MSR|GraniteShares Autocallable MSTR ETF|G|N|N|100|Y|N
-MSS|Maison Solutions Inc. - Class A Common Stock|S|N|E|100|N|N
+MSS|Maison Solutions Inc. - Class A Common Stock|S|N|H|100|N|N
 MST|Defiance Leveraged Long + Income MSTR ETF|G|N|N|100|Y|N
 MSTP|GraniteShares 2x Long MSTR Daily ETF|G|N|N|100|Y|N
 MSTR|Strategy Inc - Class A Common Stock|Q|N|N|100|N|N
@@ -3471,7 +3468,7 @@ NOEMR|CO2 Energy Transition Corp. - Right|S|N|N|100|N|N
 NOEMU|CO2 Energy Transition Corp. - Unit|S|N|N|100|N|N
 NOEMW|CO2 Energy Transition Corp. - Warrant|S|N|N|100|N|N
 NOMA|NOMADAR Corp. - Class A Common Stock|S|N|N|100|N|N
-NORD|Nordicus Partners Corporation - Common Stock|S|N|N|100|N|N
+NORD|Nordicus Partners Corporation - Common Stock|S|N|E|100|N|N
 NOVT|Novanta Inc. - Common Shares|Q|N|N|100|N|N
 NOVTU|Novanta Inc. - Tangible Equity Units|Q|N|N|100|N|N
 NOWL|GraniteShares 2x Long NOW Daily ETF|G|N|N|100|Y|N
@@ -3853,6 +3850,7 @@ PEZ|Invesco Dorsey Wright Consumer Cyclicals Momentum ETF|G|N|N|100|Y|N
 PFAI|Pinnacle Food Group Limited - Class A Common Shares|S|N|N|100|N|N
 PFBC|Preferred Bank - Common Stock|Q|N|N|100|N|N
 PFDE|Pathfinder Disciplined US Equity ETF|G|N|N|100|Y|N
+PFDM|Pathfinder Disciplined Midcap Equity ETF|G|N|N|100|Y|N
 PFF|iShares Preferred and Income Securities ETF|G|N|N|100|Y|N
 PFG|Principal Financial Group Inc - Common Stock|Q|N|N|100|N|N
 PFI|Invesco Dorsey Wright Financial Momentum ETF|G|N|N|100|Y|N
@@ -3884,7 +3882,6 @@ PICS|PicS N.V. - Class A Common Shares|Q|N|N|100|N|N
 PID|Invesco International Dividend Achievers ETF|G|N|N|100|Y|N
 PIE|Invesco Dorsey Wright Emerging Markets Momentum ETF|G|N|N|100|Y|N
 PIII|P3 Health Partners Inc. - Class A Common Stock|S|N|N|100|N|N
-PIIIW|P3 Health Partners Inc. - Warrant|S|N|N|100|N|N
 PIO|Invesco Global Water ETF|G|N|N|100|Y|N
 PIVT|VanEck Pivotal Trends ETF|G|N|N|100|Y|N
 PIZ|Invesco Dorsey Wright Developed Markets Momentum ETF|G|N|N|100|Y|N
@@ -4034,7 +4031,7 @@ PTGX|Protagonist Therapeutics, Inc. - Common Stock|G|N|N|100|N|N
 PTH|Invesco Dorsey Wright Healthcare Momentum ETF|G|N|N|100|Y|N
 PTIR|GraniteShares 2x Long PLTR Daily ETF|G|N|N|100|Y|N
 PTLO|Portillo's Inc. - Class A Common Stock|Q|N|N|100|N|N
-PTN|Palatin Technologies, Inc. - Common Stock|S|N|N|100|N|N
+PTN|Palatin Technologies, Inc. - Common Stock|S|N|D|100|N|N
 PTNQ|Pacer Trendpilot 100 ETF|G|N|N|100|Y|N
 PTON|Peloton Interactive, Inc. - Common Stock|Q|N|N|100|N|N
 PTOR|Praetorian Acquisition Corp. - Class A Ordinary Shares|G|N|N|100|N|N
@@ -4285,7 +4282,7 @@ RLAY|Relay Therapeutics, Inc. - Common Stock|G|N|N|100|N|N
 RLMD|Relmada Therapeutics, Inc. - Common Stock|S|N|N|100|N|N
 RMBI|Richmond Mutual Bancorporation, Inc. - Common Stock|S|N|N|100|N|N
 RMBS|Rambus, Inc. - Common Stock|Q|N|N|100|N|N
-RMCF|Rocky Mountain Chocolate Factory, Inc. - Common Stock|S|N|N|100|N|N
+RMCF|Rocky Mountain Chocolate Factory, Inc. - Common Stock|S|N|D|100|N|N
 RMCO|Royalty Management Holding Corporation - Class A Common Stock|S|N|N|100|N|N
 RMCOW|Royalty Management Holding Corporation - Warrant|S|N|N|100|N|N
 RMIX|Suncrete, Inc. - Class A Common Stock|G|N|N|100|N|N
@@ -4414,8 +4411,8 @@ SBLK|Star Bulk Carriers Corp. - Common Shares|Q|N|N|100|N|N
 SBRA|Sabra Health Care REIT, Inc. - Common Stock|Q|N|N|100|N|N
 SBUX|Starbucks Corporation - Common Stock|Q|N|N|100|N|N
 SCA|GraniteShares Autocallable SMCI ETF|G|N|N|100|Y|N
-SCAG|Scage Future - American Depositary Shares|G|N|D|100|N|N
-SCAGW|Scage Future - Warrants|S|N|N|100|N|N
+SCAG|Scage Future - American Depositary Shares|G|N|H|100|N|N
+SCAGW|Scage Future - Warrants|S|N|E|100|N|N
 SCAT|Southern Cross Acquisition II Corp. - Ordinary Shares|G|N|N|100|N|N
 SCATR|Southern Cross Acquisition II Corp. - Rights|G|N|N|100|N|N
 SCATU|Southern Cross Acquisition II Corp. - Units|S|N|N|100|N|N
@@ -4425,8 +4422,8 @@ SCHL|Scholastic Corporation - Common Stock|Q|N|N|100|N|N
 SCII|SC II Acquisition Corp. - Class A ordinary share|G|N|N|100|N|N
 SCIIR|SC II Acquisition Corp. - Rights|G|N|N|100|N|N
 SCIIU|SC II Acquisition Corp. - Units|G|N|N|100|N|N
-SCLX|Scilex Holding Company - Common Stock|S|N|D|100|N|N
-SCLXW|Scilex Holding Company - Warrant|S|N|D|100|N|N
+SCLX|Scilex Holding Company - Common Stock|S|N|H|100|N|N
+SCLXW|Scilex Holding Company - Warrant|S|N|H|100|N|N
 SCNI|Scinai Immunotherapeutics Ltd. - American Depositary Shares|S|N|N|100|N|N
 SCNX|Scienture Holdings, Inc. - Common Stock|S|N|N|100|N|N
 SCOR|comScore, Inc. - Common Stock|Q|N|N|100|N|N
@@ -4558,7 +4555,6 @@ SLDB|Solid Biosciences Inc. - Common Stock|Q|N|N|100|N|N
 SLDE|Slide Insurance Holdings, Inc. - Common Stock|Q|N|N|100|N|N
 SLDP|Solid Power, Inc. - Class A Common Stock|Q|N|N|100|N|N
 SLDPW|Solid Power, Inc. - Warrant|Q|N|N|100|N|N
-SLE|Super League Enterprise, Inc. - Common Stock|S|N|N|100|N|N
 SLGB|Smart Logistics Global Limited - Class A Ordinary Shares|S|N|D|100|N|N
 SLGL|Sol-Gel Technologies Ltd. - Ordinary Shares|S|N|N|100|N|N
 SLM|SLM Corporation - Common Stock|Q|N|N|100|N|N
@@ -4747,6 +4743,7 @@ SUMAR|SUMA Acquisition Corporation - Rights|G|N|N|100|N|N
 SUMAU|SUMA Acquisition Corporation - Units|G|N|N|100|N|N
 SUNE|SUNation Energy, Inc. - Common Stock|S|N|N|100|N|N
 SUNS|Sunrise Realty Trust, Inc. - Common Stock|S|N|N|100|N|N
+SUPA|Superplanet, Inc. - Common Stock|S|N|N|100|N|N
 SUPN|Supernus, Inc. - Common Stock|Q|N|N|100|N|N
 SUPP|TCW Transform Supply Chain ETF|G|N|N|100|Y|N
 SUPX|SuperX AI Technology Limited - Ordinary Shares|S|N|N|100|N|N
@@ -4860,7 +4857,6 @@ TDWDR|Tailwind 2.0 Acquisition Corp. - Rights|G|N|N|100|N|N
 TDWDU|Tailwind 2.0 Acquisition Corp. - Unit|G|N|N|100|N|N
 TEAD|Teads Holding Co. - Common Stock|Q|N|D|100|N|N
 TEAM|Atlassian Corporation  - Class A Common Stock|Q|N|N|100|N|N
-TECH|Bio-Techne Corp - Common Stock|Q|N|N|100|N|N
 TECX|Tectonic Therapeutic, Inc. - Common Stock|G|N|N|100|N|N
 TECY|GraniteShares YieldBOOST Technology ETF|G|N|N|100|Y|N
 TEKX|State Street Galaxy Transformative Tech Accelerators ETF|G|N|N|100|Y|N
@@ -5181,7 +5177,7 @@ UYSCR|UY Scuti Acquisition Corp. - Rights|S|N|N|100|N|N
 UYSCU|UY Scuti Acquisition Corp. - Units|S|N|N|100|N|N
 UZX|Linkage Global Inc - Class A Ordinary Shares|S|N|N|100|N|N
 VABK|Virginia National Bankshares Corporation - Common Stock|S|N|N|100|N|N
-VAI|Valor Energy Incorporated - Common Stock|S|N|D|100|N|N
+VAI|Valor Energy Incorporated - Common Stock|S|N|N|100|N|N
 VALN|Valneva SE - American Depositary Shares|Q|N|N|100|N|N
 VALU|Value Line, Inc. - Common Stock|S|N|N|100|N|N
 VANI|Vivani Medical, Inc.  - Common Stock|S|N|N|100|N|N
@@ -5494,6 +5490,7 @@ XP|XP Inc. - Class A Common Stock|Q|N|N|100|N|N
 XPEG|Leverage Shares 2X Long XPEV Daily ETF|G|N|N|100|Y|N
 XPEL|XPEL, Inc. - Common Stock|S|N|N|100|N|N
 XPON|Expion Energy, Inc. - Common Stock|S|N|N|100|N|N
+XPU|KICK CPU Index ETF|G|N|N|100|Y|N
 XQQI|NEOS Boosted Nasdaq-100 High Income ETF|G|N|N|100|Y|N
 XRAY|DENTSPLY SIRONA Inc. - Common Stock|Q|N|N|100|N|N
 XRPC|Canary XRP ETF|G|N|N|100|Y|N
@@ -5607,4 +5604,4 @@ ZXZZT|NASDAQ TEST STOCK|G|Y|N|100|N|N
 ZYBT|Zhengye Biotechnology Holding Limited - Class A Ordinary Shares|S|N|N|100|N|N
 ZYME|Zymeworks Inc. - Common Stock|Q|N|N|100|N|N
 ZYN|PTL LTD - Class A Ordinary Shares|S|N|N|100|N|N
-File Creation Time: 1202202618:01|||||||
+File Creation Time: 1203202618:01|||||||
