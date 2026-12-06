@@ -23,14 +23,14 @@
 ## 更新フロー
 
 1. **銘柄マスタ**（`src/master.py`）: NASDAQ Trader の `nasdaqlisted.txt` / `otherlisted.txt` をダウンロード。成功時は `data/*.txt` スナップショットを差し替え、失敗時はリポジトリ内スナップショットで継続。NYSE / NASDAQ / NYSE American の普通株のみ抽出（ETF・REIT・優先株・ADR・SPAC・ユニット等は除外）。
-2. **価格・セクター**（`src/yahoo.py`）: chart API（`range=5d&interval=1d`）で終値・出来高を取得。終値・前日比は close の最後の2点から `(P_n/P_{n-1}-1)*100` で自前計算。セクターは quoteSummary（assetProfile、クッキー＋crumb）で別途取得し、失敗銘柄は「未分類」。恒常失敗銘柄は `YAHOO_EXCLUDE` で Yahoo リクエストを省略。
-3. **フォールバック**（`src/stooq.py`）: Yahoo 失敗銘柄のみ、日次CSV（`{ticker}.us`）の最後の2営業日で同様に算出。
+2. **価格・セクター**（`src/yahoo.py`）: chart API（`range=1mo&interval=1d`）で終値・出来高を取得。終値・前日比は close の最後の2点から `(P_n/P_{n-1}-1)*100` で自前計算。未完了の取引日バー（当日の通常取引終了 16:00 ET 前・未来日付）は `src/trading_day.py` のガードで除外し、直近の完了取引日基準で算出する。セクターは quoteSummary（assetProfile、クッキー＋crumb）で別途取得し、失敗銘柄は「未分類」。恒常失敗銘柄は `YAHOO_EXCLUDE` で Yahoo リクエストを省略。
+3. **フォールバック**（`src/stooq.py`）: Yahoo 失敗銘柄のみ、日次CSV（`{ticker}.us`）の最後の2営業日で同様に算出。同じガードで未完了行を除外する。
 4. **統合**（`src/update.py`）: 銘柄マスタ（全列を `fields` に保持）＋価格 `{close, change_pct, volume, as_of}`＋セクターを `docs/data/latest.json` に書き出す。日次バーは保持しない。
 
 ## 配信フロー
 
 - ローカル: `run_local.sh` が venv 作成・依存インストール・更新・`docs/` 簡易サーバまで担う。
-- CI/CD: `.github/workflows/update.yml` が UTC 4:15 火-土（JST 13:15 火-土。Yahoo の日次バー確定後）に実行し、`[skip ci]` 付きで `main` に push。GitHub Pages（branch `main` / `/docs`）が配信。API キー・secret は不要。
+- CI/CD: Oracle Cloud VM の cron が JST 火〜土 09:15（米国通常引け後・夜間セッション開始前）に `run_update.sh` を実行し、`[skip ci]` 付きで `main` に push。`.github/workflows/update.yml` は手動 `workflow_dispatch` のみ（VM 停止時の再実行用）。GitHub Pages（branch `main` / `/docs`）が配信。API キー・secret は不要。
 
 ## 主要な設計判断（変更時は spec.md と照合）
 

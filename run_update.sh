@@ -1,6 +1,7 @@
 #!/bin/bash
 # Oracle Cloud VM の cron から定期実行される更新スクリプト。
-# crontab 例: 30 14 * * 2-6 ~/ustick/run_update.sh >> ~/ustick/update.log 2>&1
+# crontab 例: 15 9 * * 2-6 ~/ustick/run_update.sh >> ~/ustick/update.log 2>&1
+# 米国通常引け（冬 06:00 JST）後・夜間セッション開始（冬 11:00／夏 10:00 JST）前に終わらせるため。夏時間でも同じ設定で通年運用する。
 set -e
 cd "$(dirname "$0")"
 

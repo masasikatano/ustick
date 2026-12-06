@@ -13,8 +13,11 @@ import csv
 import io
 import logging
 import time
+from datetime import date, datetime
 
 import requests
+
+from src.trading_day import is_completed_trade_date
 
 log = logging.getLogger("stooq")
 
@@ -28,13 +31,23 @@ def symbol(ticker: str) -> str:
     return ticker.replace(".", "-").lower() + ".us"
 
 
-def parse_csv(text: str) -> dict | None:
+def parse_csv(text: str, now: datetime | None = None) -> dict | None:
     """日次CSVのテキストから終値・前日比・出来高・基準日を算出する。
 
     最後の2営業日の Close で (P_n/P_{n-1}-1)*100 を計算する。
-    データが不足する場合は None を返す。
+    未完了の取引日行（当日の通常取引終了 16:00 ET 前、未来日付）は除外する。
+    除外後に行が残らない場合は None を返す。now が None の場合は現在時刻を使う。
     """
     rows = [r for r in csv.DictReader(io.StringIO(text)) if r.get("Close")]
+    kept = []
+    for r in rows:
+        try:
+            d = date.fromisoformat(r["Date"])
+        except (KeyError, ValueError):
+            continue
+        if is_completed_trade_date(d, now):
+            kept.append(r)
+    rows = kept
     if not rows:
         return None
     try:

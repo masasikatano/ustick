@@ -30,7 +30,7 @@ def test_parse_chart_calculates_change_pct():
     assert parsed["close"] == 255.0
     assert abs(parsed["change_pct"] - round((255.0 / 250.0 - 1) * 100, 3)) < 1e-9
     assert parsed["volume"] == 1200  # close と同じ最終ポイントの出来高
-    assert parsed["as_of"] == "2026-10-23"
+    assert parsed["as_of"] == "2026-10-22"  # timestamp の ET 日付（UTC 10-23 00:00 = ET 10-22 20:00）
     # RVol = 当日出来高 / 直近20日平均出来高
     assert parsed["avg_volume_20d"] == 1100.0
     assert parsed["rvol"] == round(1200 / 1100.0, 2)

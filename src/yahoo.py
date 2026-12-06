@@ -20,9 +20,11 @@ from __future__ import annotations
 
 import logging
 import time
-from datetime import date
+from datetime import datetime, timezone
 
 import requests
+
+from src.trading_day import is_completed_trade_date, trade_date_from_timestamp
 
 log = logging.getLogger("yahoo")
 
@@ -45,15 +47,17 @@ def symbol(ticker: str) -> str:
     return ticker.replace(".", "-")
 
 
-def parse_chart(data: dict) -> dict | None:
+def parse_chart(data: dict, now: datetime | None = None) -> dict | None:
     """chart API レスポンスから終値・前日比・出来高・基準日・平均出来高・RVol を算出する。
 
     close 配列の最後の2点から (P_n/P_{n-1}-1)*100 を計算する。
-    出来高は close と同じ最終ポイントの volume を採用し、
-    最終点が None の場合は直近の有効値にフォールバックする。
+    未完了の取引日バー（当日の通常取引終了 16:00 ET 前、または未来日付）は除外する。
+    出来高は (timestamp, close, volume) の組で扱い、最終バーの volume を採用し、
+    最終バーが None の場合は直近の有効値にフォールバックする。
     avg_volume_20d は出来高の直近20営業日の有効値の平均（有効値がなければ None）。
     rvol は volume / avg_volume_20d（算出不可は None）。
-    取得できない場合は None を返す。
+    as_of は採用した最終バーの取引日（ET 基準）。完了バーがなければ None を返す。
+    now が None の場合は現在時刻（UTC）を使う。
     """
     try:
         result = data["chart"]["result"][0]
@@ -63,27 +67,30 @@ def parse_chart(data: dict) -> dict | None:
         timestamps = result["timestamp"]
     except (KeyError, IndexError, TypeError):
         return None
-    points = [(ts, c) for ts, c in zip(timestamps, closes) if c is not None]
-    if not points:
+    vols = list(volumes) if volumes else [None] * len(closes)
+    triples = [
+        (ts, c, v)
+        for ts, c, v in zip(timestamps, closes, vols)
+        if c is not None and is_completed_trade_date(trade_date_from_timestamp(ts), now)
+    ]
+    if not triples:
         return None
-    last_ts, last_close = points[-1]
+    last_ts, last_close, last_vol = triples[-1]
     change_pct = None
-    if len(points) >= 2:
-        prev = points[-2][1]
+    if len(triples) >= 2:
+        prev = triples[-2][1]
         if prev:
             change_pct = round((last_close / prev - 1) * 100, 3)
     volume = None
-    if volumes:
-        for v in reversed(volumes[:len(points)]):
-            if v is not None:
-                volume = int(v)
-                break
+    for _, _, v in reversed(triples):
+        if v is not None:
+            volume = int(v)
+            break
     avg_volume_20d = None
-    if volumes:
-        valid = [int(v) for v in volumes[:len(points)] if v is not None]
-        tail = valid[-20:]
-        if tail:
-            avg_volume_20d = float(sum(tail) / len(tail))
+    valid = [int(v) for _, _, v in triples if v is not None]
+    tail = valid[-20:]
+    if tail:
+        avg_volume_20d = float(sum(tail) / len(tail))
     rvol = None
     if volume is not None and avg_volume_20d:
         rvol = round(volume / avg_volume_20d, 2)
@@ -91,7 +98,7 @@ def parse_chart(data: dict) -> dict | None:
         "close": float(last_close),
         "change_pct": change_pct,
         "volume": volume,
-        "as_of": date.fromtimestamp(last_ts).isoformat(),
+        "as_of": trade_date_from_timestamp(last_ts).isoformat(),
         "avg_volume_20d": avg_volume_20d,
         "rvol": rvol,
     }

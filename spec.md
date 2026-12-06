@@ -13,8 +13,8 @@ NYSE・NASDAQ・NYSE American 上場個別株（普通株）のセクター別�
      - Stooq: Yahoo で取得失敗した銘柄のみ、日次CSV（`https://stooq.com/q/d/l/?s={ティッカー}.us&i=d`）の最後の2営業日の close で同様に算出して埋める。APIキー不要。日次バー全体は latest.json に保持しない。
 
 2. **更新スケジュール**
-   - 日次1回。**Yahoo の日次バー確定（ET で当日分が揃うのは翌日未明頃）を待って**、UTC 4:15 火-土（JST 13:15 火-土、ET 前日 23:15 / 当日 0:15）と `workflow_dispatch` で Actions を回し、米国市場クローズ後の確定値で (a) Yahoo Finance から価格取得（Stooq フォールバック）、(b) マスタの差分チェック＆差し替え。
-   - `[skip ci]` 付きで main に push（jptick 同様）。
+   - 日次1回。Oracle Cloud VM の cron が JST 火〜土 09:15（米国通常取引の引け＝冬 06:00 JST 後、夜間セッション開始＝冬 11:00／夏 10:00 JST 前に実行が終わる時刻）に `run_update.sh` を回し、米国市場クローズ後の確定値で (a) Yahoo Finance から価格取得（Stooq フォールバック）、(b) マスタの差分チェック＆差し替え。
+   - `[skip ci]` 付きで main に push（jptick 同様）。GitHub Actions（`.github/workflows/update.yml`）は手動 `workflow_dispatch` のみ（VM 停止時の再実行用）。
 
 3. **セクター区分**
    - NASDAQ Trader のマスタには業種列がないため、**セクターは Yahoo から取得する**（価格取得と同じレスポンス系列に sector/industry を含める）。
@@ -42,6 +42,7 @@ NYSE・NASDAQ・NYSE American 上場個別株（普通株）のセクター別�
    - 恒常的に Yahoo から取得失敗する銘柄は `src/yahoo.py` の `YAHOO_EXCLUDE` で管理し、Yahoo リクエストを省いて Stooq フォールバックで埋める。
    - 終値・前日比はいずれのソースでも close の最後の2点から自前計算する（前日比% = (P_n/P_{n-1}-1)*100）。Yahoo の `meta.regularMarketChangePercent` は使わない。
    - 出来高は終値と同じ基準日のものを使う（Yahoo は `indicators.quote.volume` の最終ポイント、Stooq は最終営業日の `Volume`）。取得できなければ `volume: null` で表示は「—」。
+   - 未完了の取引日バーは採用しない（当日の通常取引終了 16:00 ET 前・未来日付のバー／行を除外し、直近の完了取引日基準で算出する）。
    - Stooq のティッカー形式は `{ティッカー}.us`（例: AAPL → `aapl.us`、BRK.B → `brk-b.us` のような置換ルールが必要。実装時に値域をテストで固定する）。
    - API キーは不要（Yahoo も Stooq も）。リポジトリ secret は設定しない。
 

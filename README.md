@@ -39,7 +39,7 @@ pytest -q
 
 リポジトリ Settings → Pages → **Deploy from a branch** → Branch: `main`、Folder: `/docs`。
 
-定期更新は Oracle Cloud VM（VM.Standard.E2.1.Micro）の cron が JST 火〜土 14:30（Yahoo の米国日次バー確定＝ET 0:30/1:30 直後。GitHub Actions のスケジュール実行はキューイングで数時間遅延するため移管）に Yahoo Finance から価格を取り（Stooq はフォールバック）、シンボルディレクトリの差分チェック＆差し替えをして `latest.json` を `[skip ci]` 付きで `main` に push します。GitHub Actions（`.github/workflows/update.yml`）は手動 `workflow_dispatch` のみ（VM 停止時の再実行用）。API キーは不要です。
+定期更新は Oracle Cloud VM（VM.Standard.E2.1.Micro）の cron が JST 火〜土 09:15（米国通常取引の引け＝冬 06:00 JST 後、夜間セッション開始＝冬 11:00／夏 10:00 JST 前に実行が終わる時刻。GitHub Actions のスケジュール実行はキューイングで数時間遅延するため移管）に Yahoo Finance から価格を取り（Stooq はフォールバック）、シンボルディレクトリの差分チェック＆差し替えをして `latest.json` を `[skip ci]` 付きで `main` に push します。未完了の取引日バー（当日の通常取引終了 16:00 ET 前・未来日付）は採用せず、直近の完了取引日基準で算出します。GitHub Actions（`.github/workflows/update.yml`）は手動 `workflow_dispatch` のみ（VM 停止時の再実行用）。API キーは不要です。
 
 ## プロジェクト構造
 
