@@ -18,6 +18,11 @@ JST = ZoneInfo("Asia/Tokyo")
 
 UNCATEGORIZED = "未分類"
 
+# セクターキャッシュ。Yahoo のセクターは日々変わらないため、価格とは分離して
+# このファイルに保持し、基本は週1回（＋新規上場分）だけ Yahoo に取りに行く。
+SECTOR_CACHE = ROOT / "data" / "sectors.json"
+SECTOR_REFRESH_DAYS = 7
+
 
 def load_dotenv() -> None:
     path = ROOT / ".env"
@@ -95,11 +100,55 @@ def build_payload(records: list[dict], prices: dict[str, dict]) -> dict:
     }
 
 
+def load_sector_cache(path: Path | None = None) -> dict[str, str]:
+    """data/sectors.json を読む。なければ空 dict（path 指定で差し替え可・テスト用）。"""
+    path = path or SECTOR_CACHE
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+        if isinstance(data, dict):
+            return {str(k): str(v) for k, v in data.items()}
+    except (OSError, ValueError):
+        pass
+    return {}
+
+
+def save_sector_cache(sectors: dict[str, str], path: Path | None = None) -> None:
+    path = path or SECTOR_CACHE
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(sectors, ensure_ascii=False, sort_keys=True),
+                    encoding="utf-8")
+
+
+def sector_refresh_targets(tickers: list[str], cache: dict[str, str],
+                           path: Path | None = None) -> list[str]:
+    """今回 Yahoo にセクターを取りに行く銘柄を決める。
+
+    キャッシュ全体が SECTOR_REFRESH_DAYS より古い（or キャッシュなし）場合は全件、
+    そうでなければキャッシュにない銘柄（新規上場等）のみ。
+    """
+    path = path or SECTOR_CACHE
+    try:
+        age_days = (datetime.now().timestamp() - path.stat().st_mtime) / 86400
+    except OSError:
+        age_days = float("inf")
+    if age_days >= SECTOR_REFRESH_DAYS:
+        return list(tickers)
+    return [t for t in tickers if t not in cache]
+
+
 def run() -> dict:
     load_dotenv()
     records = master.load_master()
     tickers = [rec["ticker"] for rec in records]
     prices = yahoo.fetch_prices(tickers)
+    # セクターはキャッシュ＋週1回更新で Yahoo へのリクエストを減らす
+    cache = load_sector_cache()
+    targets = sector_refresh_targets(tickers, cache)
+    if targets:
+        log.info("セクター更新: %s 銘柄を Yahoo から取得（キャッシュ %s 件）",
+                 len(targets), len(cache))
+        cache.update(yahoo.fetch_sectors(targets))
+        save_sector_cache(cache)
     # Yahoo で取得できなかった銘柄は Stooq の日次CSVで埋める（それも失敗は行を残す）
     missing = [t for t in tickers if t not in prices]
     if missing:
@@ -107,6 +156,8 @@ def run() -> dict:
         for ticker, price in stooq.fetch_prices(tickers=missing).items():
             if ticker in missing:
                 prices.setdefault(ticker, price)
+    for ticker, price in prices.items():
+        price["sector"] = cache.get(ticker)
     return build_payload(records, prices)
 
 

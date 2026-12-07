@@ -20,8 +20,8 @@ PORT=9000 ./run_local.sh
 
 - **銘柄マスタ**: NASDAQ Trader の symboldirectory（[nasdaqlisted.txt](https://www.nasdaqtrader.com/dynamic/symdir/nasdaqlisted.txt) / [otherlisted.txt](https://www.nasdaqtrader.com/dynamic/symdir/otherlisted.txt)。固定 URL・パイプ区切りテキスト）。取得に成功したら `data/*.txt` のスナップショットを差し替え、失敗時はリポジトリ内スナップショットを使う。全列は `fields` として保持する（表示はしない）。
 - **対象銘柄の絞り込み**: NYSE・NASDAQ・NYSE American の普通株のみ。otherlisted の Exchange 列は N=NYSE / A=NYSE American のみ対象（P=NYSE Arca / Z=Cboe は除外）。ETF フラグ・NextShares・Test Issue と、セキュリティ名のキーワード（Preferred / Depositary / Warrant / Units / Rights / Notes / Debenture / Ordinary / Acquisition Corp / REIT）で普通株以外を除外する。
-- **価格（主）**: Yahoo Finance の chart API（`query1.finance.yahoo.com/v8/finance/chart/{ティッカー}?interval=1d&range=5d`。米国株は接尾辞なし、ティッカーの `.` は `-` に置換）。終値・前日比は close 配列の最後の2点から `(P_n/P_{n-1}-1)*100` で自前計算する。出来高は `volume` 配列の最終ポイント（None なら直近の有効値）。リクエスト間隔は 0.1 秒（4,700 銘柄で 15〜20 分。セクター取得も同タイミングで行うため倍になる）。
-- **セクター**: chart レスポンスには含まれないため、Yahoo の quoteSummary（assetProfile モジュール）をクッキー＋crumb で別途取得する。取得できない銘柄は「未分類」タブ。恒常失敗する銘柄は `src/yahoo.py` の `YAHOO_EXCLUDE` で管理し、Yahoo リクエストを省いて Stooq フォールバックで埋める。
+- **価格（主）**: Yahoo Finance の chart API（`query1.finance.yahoo.com/v8/finance/chart/{ティッカー}?interval=1d&range=5d`。米国株は接尾辞なし、ティッカーの `.` は `-` に置換）。終値・前日比は close 配列の最後の2点から `(P_n/P_{n-1}-1)*100` で自前計算する。出来高は `volume` 配列の最終ポイント（None なら直近の有効値）。16 ワーカー並列で取得する（`USTICK_WORKERS` で変更可。数十分で完了する）。
+- **セクター**: chart レスポンスには含まれないため、Yahoo の quoteSummary（assetProfile モジュール）をクッキー＋crumb で別途取得する。取得できない銘柄は「未分類」タブ。セクターは日々変わらないため `data/sectors.json` にキャッシュし、7日経過時と新規上場分のみ再取得する（価格取得とは分離）。恒常失敗する銘柄は `src/yahoo.py` の `YAHOO_EXCLUDE` で管理し、Yahoo リクエストを省いて Stooq フォールバックで埋める。
 - **価格（フォールバック）**: [Stooq](https://stooq.com/) の日次CSV（`https://stooq.com/q/d/l/?s={ティッカー}.us&i=d`。小文字＋`.` → `-`＋`.us`）。Yahoo で取れなかった銘柄だけ埋める。最後の2営業日の Close で同様に終値・前日比を算出し、UI 上は Yahoo の値と混在して「参考値（USD, YYYY-MM-DD時点）」と明記する。日次バーは latest.json に保持しない。
 
 API キーは不要（Yahoo も Stooq も）。リポジトリ secret は設定しない。

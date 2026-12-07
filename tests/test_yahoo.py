@@ -69,20 +69,41 @@ def test_symbol():
     assert yahoo.symbol("BRK.B") == "BRK-B"
 
 
-@patch("src.yahoo._fetch_sector", return_value="Technology")
 @patch("src.yahoo._fetch_one")
-def test_fetch_prices_skips_failures(mock_fetch, mock_sector):
+def test_fetch_prices_skips_failures(mock_fetch):
     # 取得失敗した銘柄は戻り値に含めず「データなし」扱いにする
-    mock_fetch.side_effect = [
-        {"close": 255.0, "change_pct": 0.5, "volume": 1200,
-         "as_of": "2026-10-23", "sector": "Technology",
-         "avg_volume_20d": 1000.0, "rvol": 1.2},
-        None,
-    ]
+    # （並列取得のため side_effect はスレッドセーフな関数で与える）
+    def fake(ticker, session, crumb):
+        if ticker == "AAPL":
+            return {"close": 255.0, "change_pct": 0.5, "volume": 1200,
+                    "as_of": "2026-10-23", "sector": None,
+                    "avg_volume_20d": 1000.0, "rvol": 1.2}
+        return None
+    mock_fetch.side_effect = fake
     out = yahoo.fetch_prices(["AAPL", "ZZZZ"])
     assert out == {"AAPL": {"close": 255.0, "change_pct": 0.5, "volume": 1200,
-                            "as_of": "2026-10-23", "sector": "Technology",
+                            "as_of": "2026-10-23", "sector": None,
                             "avg_volume_20d": 1000.0, "rvol": 1.2}}
+
+
+@patch("src.yahoo._fetch_sector")
+def test_fetch_sectors_returns_only_successes(mock_sector):
+    # セクター取得は価格と分離。取得できた銘柄だけ返す
+    mock_sector.side_effect = lambda ticker, session, crumb: {
+        "AAPL": "Technology", "ZZZZ": None}[ticker]
+    out = yahoo.fetch_sectors(["AAPL", "ZZZZ"])
+    assert out == {"AAPL": "Technology"}
+
+
+@patch("src.yahoo._fetch_sector")
+def test_fetch_sectors_respects_exclude(mock_sector):
+    yahoo.YAHOO_EXCLUDE.add("ZZZZ")
+    try:
+        out = yahoo.fetch_sectors(["ZZZZ"])
+        assert out == {}
+        mock_sector.assert_not_called()
+    finally:
+        yahoo.YAHOO_EXCLUDE.discard("ZZZZ")
 
 
 def test_parse_chart_rvol_uses_last_20_volumes():

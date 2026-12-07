@@ -1,11 +1,13 @@
-"""Yahoo Finance から終値・前日比・セクターを取得する（主データソース）。
+"""Yahoo Finance から終値・前日比（価格）とセクターを取得する（主データソース）。
 
 価格エンドポイント: https://query1.finance.yahoo.com/v8/finance/chart/{symbol}?interval=1d&range=1mo
-米国株のためティッカーは接尾辞なし（ティッカーの "." は Yahoo 形式の "-" に置換。
+米国株のためティッカーは接尾辞なし（ティッカーの "." は Yahoo 形式の "-" に置換）。
+価格はスレッドプールで並列取得する（ワーカー数は MAX_WORKERS）。
 
 セクターエンドポイント: https://query1.finance.yahoo.com/v10/finance/quoteSummary/{symbol}?modules=assetProfile
 （chart レスポンスにはセクターが含まれないため別途取得する。
 クッキー（fc.yahoo.com）＋ crumb（/v1/test/getcrumb）が必要。未取得時は sector=None）
+セクターは日々変わらないため価格と分離し、呼び出し側でキャッシュして週1回程度更新する。
 
 終値・前日比は close 配列の最後の2点から自前で算出する
 （(P_n/P_{n-1}-1)*100。spec.md の定義と一致させるため
@@ -19,7 +21,10 @@ meta.regularMarketChangePercent は使わない）。
 from __future__ import annotations
 
 import logging
+import os
+import threading
 import time
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 
 import requests
@@ -32,8 +37,11 @@ CHART_URL = "https://query1.finance.yahoo.com/v8/finance/chart/{symbol}"
 PROFILE_URL = "https://query1.finance.yahoo.com/v10/finance/quoteSummary/{symbol}"
 COOKIE_URL = "https://fc.yahoo.com"
 CRUMB_URL = "https://query1.finance.yahoo.com/v1/test/getcrumb"
-REQUEST_INTERVAL = 0.1  # リクエスト間の間隔（秒）。4,000+ 銘柄で 7〜8 分
+REQUEST_INTERVAL = 0.1  # 同一ワーカー内のリクエスト間隔（秒）
 RETRIES = 3
+# 並列ワーカー数。4,700 銘柄 × 価格1リクエストを分散し、数十分で終わらせる。
+# USTICK_WORKERS 環境変数で上書き可。
+MAX_WORKERS = max(1, int(os.environ.get("USTICK_WORKERS", "16")))
 
 # Yahoo で取得を除外する銘柄コード（必要になったらここに追加。
 # 恒常的に Yahoo から取得失敗する銘柄はこれで省き、Stooq フォールバックで埋める）
@@ -144,6 +152,7 @@ class _CrumbClient:
 
 def _fetch_one(ticker: str, session: requests.Session, crumb: _CrumbClient,
                retries: int = RETRIES) -> dict | None:
+    """価格のみ取得する（セクターは含めない。セクターは fetch_sectors で別途取得）。"""
     url = CHART_URL.format(symbol=symbol(ticker))
     delay = 2.0
     last: Exception | None = None
@@ -154,7 +163,7 @@ def _fetch_one(ticker: str, session: requests.Session, crumb: _CrumbClient,
             parsed = parse_chart(res.json())
             if parsed is None:
                 raise ValueError("no data")
-            parsed["sector"] = _fetch_sector(ticker, session, crumb)
+            parsed["sector"] = None
             return parsed
         except Exception as e:
             last = e
@@ -179,25 +188,86 @@ def _fetch_sector(ticker: str, session: requests.Session, crumb: _CrumbClient) -
         return None
 
 
+def _thread_session() -> tuple[requests.Session, _CrumbClient]:
+    """ワーカー毎の Session＋crumb を作る（Session はスレッドセーフでないため）。"""
+    session = requests.Session()
+    session.headers.update(HEADERS)
+    return session, _CrumbClient(session)
+
+
 def fetch_prices(tickers: list[str], session: requests.Session | None = None) -> dict[str, dict]:
-    """ティッカーごとの終値・前日比・出来高・セクターを取得する。
+    """ティッカーごとの終値・前日比・出来高を取得する（セクターは含めない）。
+
+    スレッドプールで並列取得する。session 指定時は従来通り逐次取得する
+    （テスト用）。戻り値の各 price の "sector" は None（呼び出し側で統合）。
 
     戻り値: { "ティッカー": {"close": float, "change_pct": float|None,
-             "volume": int|None, "as_of": "YYYY-MM-DD", "sector": str|None,
+             "volume": int|None, "as_of": "YYYY-MM-DD", "sector": None,
              "avg_volume_20d": float|None, "rvol": float|None}, ... }
     取得失敗・除外銘柄は戻り値に含めない（呼び出し側で Stooq →「データなし」扱い）。
     """
-    session = session or requests.Session()
-    session.headers.update(HEADERS)
-    crumb = _CrumbClient(session)
+    targets = [t for t in tickers if t not in YAHOO_EXCLUDE]
     out: dict[str, dict] = {}
-    for ticker in tickers:
-        if ticker in YAHOO_EXCLUDE:
-            continue
-        price = _fetch_one(ticker, session, crumb)
-        if price is not None:
-            out[ticker] = price
+    if session is not None:
+        crumb = _CrumbClient(session)
+        for ticker in targets:
+            price = _fetch_one(ticker, session, crumb)
+            if price is not None:
+                out[ticker] = price
+            time.sleep(REQUEST_INTERVAL)
+        log.info("Yahoo Finance: %s/%s 銘柄の価格を取得", len(out), len(tickers))
+        return out
+
+    local = threading.local()
+
+    def worker(ticker: str) -> tuple[str, dict | None]:
+        sess = getattr(local, "session", None)
+        if sess is None:
+            sess, local.crumb = _thread_session()
+            local.session = sess
+        price = _fetch_one(ticker, sess, local.crumb)
         time.sleep(REQUEST_INTERVAL)
-    with_sector = sum(1 for p in out.values() if p.get("sector"))
-    log.info("Yahoo Finance: %s/%s 銘柄の価格を取得（セクター付き %s）", len(out), len(tickers), with_sector)
+        return ticker, price
+
+    with ThreadPoolExecutor(max_workers=min(MAX_WORKERS, len(targets) or 1)) as pool:
+        for ticker, price in pool.map(worker, targets):
+            if price is not None:
+                out[ticker] = price
+    log.info("Yahoo Finance: %s/%s 銘柄の価格を取得", len(out), len(tickers))
+    return out
+
+
+def fetch_sectors(tickers: list[str], session: requests.Session | None = None) -> dict[str, str]:
+    """ティッカーごとのセクターのみ取得する（並列。取得できた銘柄だけ返す）。
+
+    価格取得と分離し、週1回程度の更新＋結果キャッシュと組み合わせて使う。
+    """
+    targets = [t for t in tickers if t not in YAHOO_EXCLUDE]
+    out: dict[str, str] = {}
+    if session is not None:
+        crumb = _CrumbClient(session)
+        for ticker in targets:
+            sector = _fetch_sector(ticker, session, crumb)
+            if sector:
+                out[ticker] = sector
+            time.sleep(REQUEST_INTERVAL)
+        log.info("Yahoo セクター: %s/%s 銘柄を取得", len(out), len(tickers))
+        return out
+
+    local = threading.local()
+
+    def worker(ticker: str) -> tuple[str, str | None]:
+        sess = getattr(local, "session", None)
+        if sess is None:
+            sess, local.crumb = _thread_session()
+            local.session = sess
+        sector = _fetch_sector(ticker, sess, local.crumb)
+        time.sleep(REQUEST_INTERVAL)
+        return ticker, sector
+
+    with ThreadPoolExecutor(max_workers=min(MAX_WORKERS, len(targets) or 1)) as pool:
+        for ticker, sector in pool.map(worker, targets):
+            if sector:
+                out[ticker] = sector
+    log.info("Yahoo セクター: %s/%s 銘柄を取得", len(out), len(tickers))
     return out

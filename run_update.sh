@@ -9,7 +9,7 @@ git fetch origin && git reset --hard origin/main   # リポジトリ最新化
 
 .venv/bin/python -m src.update
 
-git add docs/data/latest.json data/*.txt
+git add docs/data/latest.json data/*.txt data/sectors.json
 if git diff --cached --quiet; then
   echo "no changes"
   exit 0

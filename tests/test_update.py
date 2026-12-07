@@ -1,6 +1,9 @@
 """latest.json スキーマのテスト。"""
 
-from src.update import build_payload
+import os
+import time
+
+from src.update import build_payload, load_sector_cache, save_sector_cache, sector_refresh_targets
 
 RECORDS = [
     {"ticker": "AAPL", "name": "Apple Inc. Common Stock", "exchange": "NASDAQ",
@@ -71,3 +74,32 @@ def test_no_prices():
     assert all(i["price"] is None for i in p["items"])
     assert all(i["sector"] == "未分類" for i in p["items"])
     assert p["reference_date"] is None
+
+
+def test_sector_cache_roundtrip(tmp_path):
+    # キャッシュの保存・読み込み。なければ空 dict
+    path = tmp_path / "sectors.json"
+    assert load_sector_cache(path) == {}
+    save_sector_cache({"AAPL": "Technology"}, path)
+    assert load_sector_cache(path) == {"AAPL": "Technology"}
+    # 壊れたファイルでも空 dict（更新が止まらない）
+    path.write_text("not json", encoding="utf-8")
+    assert load_sector_cache(path) == {}
+
+
+def test_sector_refresh_targets(tmp_path):
+    tickers = ["AAPL", "NEW"]
+    cache = {"AAPL": "Technology"}
+    # キャッシュなし → 全件取得
+    assert sector_refresh_targets(tickers, {}, tmp_path / "missing.json") == tickers
+    # 新鮮なキャッシュ → 未収録の新規上場分のみ
+    fresh = tmp_path / "fresh.json"
+    save_sector_cache(cache, fresh)
+    assert sector_refresh_targets(tickers, cache, fresh) == ["NEW"]
+    assert sector_refresh_targets(tickers, {**cache, "NEW": "Energy"}, fresh) == []
+    # 7日以上古いキャッシュ → 全件取り直し
+    old = tmp_path / "old.json"
+    save_sector_cache(cache, old)
+    eight_days = time.time() - 8 * 86400
+    os.utime(old, (eight_days, eight_days))
+    assert sector_refresh_targets(tickers, cache, old) == tickers
