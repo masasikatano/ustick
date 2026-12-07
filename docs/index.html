@@ -94,15 +94,14 @@
       return keyed.map(x => x.item);
     }
 
-    // ISO 形式（2026-10-25T02:46:27+09:00）を「2026年10月25日 午前2時46分」に整形する
+    // ISO 形式（2026-10-25T02:46:27+09:00）を「2026年10月25日(日) 02:46」に整形する
     function fmtJst(iso) {
       if (!iso) return "—";
-      const d = new Date(iso);
+      const d = iso instanceof Date ? iso : new Date(iso);
       if (isNaN(d)) return "—";
       const p = n => String(n).padStart(2, "0");
-      const ampm = d.getHours() < 12 ? "午前" : "午後";
-      const h12 = d.getHours() % 12 === 0 ? 12 : d.getHours() % 12;
-      return `${d.getFullYear()}年${d.getMonth() + 1}月${d.getDate()}日 ${ampm}${h12}時${p(d.getMinutes())}分`;
+      const wd = ["日", "月", "火", "水", "木", "金", "土"][d.getDay()];
+      return `${d.getFullYear()}年${d.getMonth() + 1}月${d.getDate()}日(${wd}) ${p(d.getHours())}:${p(d.getMinutes())}`;
     }
 
     function row(item, showCat) {
@@ -176,9 +175,9 @@
         while (d.getUTCDay() === 0 || d.getUTCDay() === 6 || d.getUTCDay() === 1) d.setUTCDate(d.getUTCDate() + 1); // JST の土・日・月は除外（月曜は米国休場のため更新なし）
         return new Date(d.getTime() - 9 * 3600e3);
       })();
-      const nextLabel = fmtJst(nextRun).replace(/ 午前9時15分$/, "");
+      const nextLabel = fmtJst(nextRun).replace(/ \d{2}:\d{2}$/, "");
       document.getElementById("meta").textContent =
-        `最終更新: ${fmtJst(DATA.generated_at)}（次回更新${nextLabel} 午前9時15分頃）　銘柄数: ${DATA.count ?? "—"}　価格データ: ${DATA.with_price_count ?? "—"} 銘柄`;
+        `最終更新: ${fmtJst(DATA.generated_at)} 次回更新: ${nextLabel} 09:15頃　銘柄数: ${DATA.count ?? "—"}　価格データ: ${DATA.with_price_count ?? "—"} 銘柄`;
       const banner = document.getElementById("banner");
       if (DATA.reference_note) {
         banner.hidden = false;
