@@ -1971,7 +1971,6 @@ FTHA|Forefront Tech Holdings Acquisition Corp - Class A Ordinary Shares|G|N|N|10
 FTHAU|Forefront Tech Holdings Acquisition Corp - Unit|G|N|N|100|N|N
 FTHAW|Forefront Tech Holdings Acquisition Corp - Warrant|G|N|N|100|N|N
 FTHI|First Trust BuyWrite Income ETF|G|N|N|100|Y|N
-FTHM|Fathom Holdings Inc. - Common Stock|S|N|N|100|N|N
 FTLF|FitLife Brands, Inc. - Common Stock|S|N|N|100|N|N
 FTNT|Fortinet, Inc. - Common Stock|Q|N|N|100|N|N
 FTQI|First Trust Nasdaq BuyWrite Income ETF|G|N|N|100|Y|N
@@ -4873,7 +4872,6 @@ TFGZ|Thornburg Focus Growth Fund|G|N|N|100|Y|N
 TFNS|T. Rowe Price Financials ETF|G|N|N|100|Y|N
 TFSL|TFS Financial Corporation - Common Stock|Q|N|N|100|N|N
 TGHL|The GrowHub Limited - Class A Ordinary Shares|S|N|D|100|N|N
-TGL|Treasure Global Inc. - Common Stock|S|N|N|100|N|N
 TGRZ|China AI Tigers LLM ETF|G|N|N|100|Y|N
 TGTX|TG Therapeutics, Inc. - Common Stock|S|N|N|100|N|N
 TH|Target Hospitality Corp. - Common Stock|S|N|N|100|N|N
@@ -5014,6 +5012,7 @@ TSDD|GraniteShares 2x Short TSLA Daily ETF|G|N|N|100|Y|N
 TSEE|T. Rowe Price Small Cap ETF|G|N|N|100|Y|N
 TSEL|Touchstone Sands Capital US Select Growth ETF|G|N|N|100|Y|N
 TSEM|Tower Semiconductor Ltd. - Ordinary Shares|Q|N|N|100|N|N
+TSGB|Treasure Global Inc. - Common Stock|S|N|N|100|N|N
 TSHA|Taysha Gene Therapies, Inc. - Common Stock|Q|N|N|100|N|N
 TSIE|Thrivent Securitized Income ETF|G|N|N|100|Y|N
 TSL|GraniteShares 1.25x Long TSLA Daily ETF|G|N|N|100|Y|N
@@ -5603,4 +5602,4 @@ ZXZZT|NASDAQ TEST STOCK|G|Y|N|100|N|N
 ZYBT|Zhengye Biotechnology Holding Limited - Class A Ordinary Shares|S|N|N|100|N|N
 ZYME|Zymeworks Inc. - Common Stock|Q|N|N|100|N|N
 ZYN|PTL LTD - Class A Ordinary Shares|S|N|N|100|N|N
-File Creation Time: 1204202621:32|||||||
+File Creation Time: 1207202618:01|||||||
