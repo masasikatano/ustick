@@ -18,6 +18,37 @@ JST = ZoneInfo("Asia/Tokyo")
 
 UNCATEGORIZED = "未分類"
 
+# Yahoo セクター名 → GICS 短名への正規化（短い方で統一。holding の sp500_gics.json と突合可能にする）。
+# 該当なしの値はそのまま通す。
+YAHOO_TO_GICS = {
+    "Financial Services": "Financials",
+    "Technology": "Information Technology",
+    "Healthcare": "Health Care",
+    "Consumer Cyclical": "Consumer Discretionary",
+    "Basic Materials": "Materials",
+    "Consumer Defensive": "Consumer Staples",
+}
+
+# holding の GICS 分類のフォールバック（Yahoo で取れない分を補完）。リポジトリ内で保持。
+GICS_FALLBACK = ROOT / "data" / "gics_fallback.json"
+
+
+def normalize_sector(name: str | None) -> str | None:
+    if not name:
+        return None
+    return YAHOO_TO_GICS.get(name, name)
+
+
+def load_gics_fallback(path: Path | None = None) -> dict[str, str]:
+    path = path or GICS_FALLBACK
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+        if isinstance(data, dict):
+            return {str(k): str(v) for k, v in data.items()}
+    except (OSError, ValueError):
+        pass
+    return {}
+
 # セクターキャッシュ。Yahoo のセクターは日々変わらないため、価格とは分離して
 # このファイルに保持し、基本は週1回（＋新規上場分）だけ Yahoo に取りに行く。
 SECTOR_CACHE = ROOT / "data" / "sectors.json"
@@ -147,8 +178,17 @@ def run() -> dict:
     if targets:
         log.info("セクター更新: %s 銘柄を Yahoo から取得（キャッシュ %s 件）",
                  len(targets), len(cache))
-        cache.update(yahoo.fetch_sectors(targets))
+        fetched = yahoo.fetch_sectors(targets)
+        cache.update({t: normalize_sector(s) for t, s in fetched.items()})
         save_sector_cache(cache)
+    # 既存キャッシュ内の旧 Yahoo 名も GICS 短名へ正規化
+    cache = {t: normalize_sector(s) for t, s in cache.items()}
+    save_sector_cache(cache)
+    # Yahoo キャッシュにない分は holding の GICS 分類で補完
+    gics = load_gics_fallback()
+    for ticker, sector in gics.items():
+        if ticker in tickers and ticker not in cache:
+            cache[ticker] = sector
     # Yahoo で取得できなかった銘柄は Stooq の日次CSVで埋める（それも失敗は行を残す）
     missing = [t for t in tickers if t not in prices]
     if missing:
