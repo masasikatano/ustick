@@ -146,9 +146,6 @@ AEYE|AudioEye, Inc. - Common Stock|S|N|N|100|N|N
 AFCG|Advanced Flower Capital Inc. - Common Stock|G|N|N|100|N|N
 AFDM|First Trust Active Factor International ETF|G|N|N|100|Y|N
 AFEM|First Trust Active Factor Emerging Markets ETF|G|N|N|100|Y|N
-AFJK|Aimei Health Technology Co., Ltd - Ordinary Share|G|N|D|100|N|N
-AFJKR|Aimei Health Technology Co., Ltd - Right|G|N|D|100|N|N
-AFJKU|Aimei Health Technology Co., Ltd - Unit|G|N|D|100|N|N
 AFOS|ARS Focused Opportunity Strategy ETF|G|N|N|100|Y|N
 AFRI|Forafric Global PLC - Ordinary Shares|S|N|N|100|N|N
 AFRIW|Forafric Global PLC - Warrants|S|N|N|100|N|N
@@ -214,7 +211,7 @@ AIP|Arteris, Inc.  - Common Stock|G|N|N|100|N|N
 AIPI|REX AI Equity Premium Income ETF|G|N|N|100|Y|N
 AIPO|Defiance AI & Power Infrastructure ETF|G|N|N|100|Y|N
 AIQ|Global X Artificial Intelligence & Technology ETF|G|N|N|100|Y|N
-AIRE|reAlpha Tech Corp. - Common Stock|S|N|N|100|N|N
+AIRE|reAlpha Tech Corp. - Common Stock|S|N|D|100|N|N
 AIRG|Airgain, Inc. - Common Stock|S|N|N|100|N|N
 AIRJ|AirJoule Technologies Corporation - Class A Common Stock|S|N|N|100|N|N
 AIRJW|AirJoule Technologies Corporation - Warrant|S|N|N|100|N|N
@@ -467,7 +464,7 @@ ATAT|Atour Lifestyle Holdings Limited - American Depositary Shares|Q|N|N|100|N|N
 ATC|GraniteShares Autocallable COIN ETF|G|N|N|100|Y|N
 ATCX|Atlas Critical Minerals Corporation - Common Stock|S|N|N|100|N|N
 ATEC|Alphatec Holdings, Inc. - Common Stock|Q|N|N|100|N|N
-ATER|Aterian, Inc. - Common Stock|S|N|D|100|N|N
+ATER|Aterian, Inc. - Common Stock|S|N|N|100|N|N
 ATEX|Anterix Inc. - Common Stock|S|N|N|100|N|N
 ATGL|Alpha Technology Group Limited - Class A Ordinary Shares|S|N|N|100|N|N
 ATHE|Alterity Therapeutics Limited - American Depositary Shares|S|N|N|100|N|N
@@ -637,7 +634,6 @@ BESO|GSR Crypto Core3 ETF|G|N|N|100|Y|N
 BETR|Better Home & Finance Holding Company - Class A Common Stock|G|N|D|100|N|N
 BETRW|Better Home & Finance Holding Company - Warrant|G|N|D|100|N|N
 BFC|Bank First Corporation - Common Stock|S|N|N|100|N|N
-BFLR|BlueFlare, Inc. - Common Stock|S|N|D|100|N|N
 BFLX|iShares Flexible Equity Active ETF|G|N|N|100|Y|N
 BFRG|Bullfrog AI Holdings, Inc. - Common Stock|S|N|D|100|N|N
 BFRGW|Bullfrog AI Holdings, Inc. - Warrants|S|N|N|100|N|N
@@ -862,7 +858,7 @@ BSVN|Bank7 Corp. - Common stock|Q|N|N|100|N|N
 BSVO|EA Bridgeway Omni Small-Cap Value ETF|G|N|N|100|Y|N
 BSY|Bentley Systems, Incorporated - Class B Common Stock|Q|N|N|100|N|N
 BTBD|BT Brands, Inc. - Common Stock|S|N|N|100|N|N
-BTBT|Bit Digital, Inc. - Ordinary Share|S|N|N|100|N|N
+BTBT|Bit Digital, Inc. - Ordinary Share|S|N|D|100|N|N
 BTCS|BTCS Inc. - Common Stock|S|N|N|100|N|N
 BTCT|BTC Digital Ltd. - Ordinary Shares|S|N|D|100|N|N
 BTDL|GraniteShares 2x Long BTDR Daily ETF|G|N|N|100|Y|N
@@ -1033,7 +1029,7 @@ CEPV|Cantor Equity Partners V, Inc. - Class A Ordinary Shares|G|N|N|100|N|N
 CERS|Cerus Corporation - Common Stock|G|N|N|100|N|N
 CERT|Certara, Inc. - Common Stock|Q|N|N|100|N|N
 CETX|Cemtrex Inc. - Common Stock|S|N|N|100|N|N
-CETY|Clean Energy Technologies, Inc. - Common Stock|S|N|E|100|N|N
+CETY|Clean Energy Technologies, Inc. - Common Stock|S|N|N|100|N|N
 CEVA|CEVA, Inc. - Common Stock|Q|N|N|100|N|N
 CFA|VictoryShares US 500 Volatility Wtd ETF|G|N|N|100|Y|N
 CFBK|CF Bankshares Inc. - Common Stock|S|N|N|100|N|N
@@ -1167,7 +1163,7 @@ CNSY|Cerenome, Inc. - Common Stock|S|N|N|100|N|N
 CNTB|Connect Biopharma Holdings Limited - Ordinary Shares|G|N|D|100|N|N
 CNTN|Canton Strategic Holdings, Inc. - Common Stock|S|N|N|100|N|N
 CNTX|Context Therapeutics Inc. - Common Stock|S|N|D|100|N|N
-CNTY|Century Casinos, Inc. - Common Stock|S|N|D|100|N|N
+CNTY|Century Casinos, Inc. - Common Stock|S|N|H|100|N|N
 CNVS|Cineverse Corp. - Class A Common Stock|S|N|N|100|N|N
 CNXC|Concentrix Corporation - Common Stock|Q|N|N|100|N|N
 CNXN|PC Connection, Inc. - Common Stock|Q|N|N|100|N|N
@@ -1581,7 +1577,7 @@ ELE|Elemental Royalty Corporation - Common Stock|S|N|N|100|N|N
 ELFY|ALPS Electrification Infrastructure ETF|G|N|N|100|Y|N
 ELIL|Direxion Daily LLY Bull 2X ETF|G|N|N|100|Y|N
 ELMT|The Elmet Group Co. - Common Stock|S|N|N|100|N|N
-ELOG|Eastern International Ltd. - Ordinary Shares|S|N|D|100|N|N
+ELOG|Eastern International Ltd. - Ordinary Shares|S|N|N|100|N|N
 ELOL|Leverage Shares 100% TSLA AND 100% SPCX Daily ETF|G|N|N|100|Y|N
 ELOX|Eloxx Pharmaceuticals, Inc. - Common Stock|S|N|N|100|N|N
 ELPW|Elong Power Holding Limited - Class A Ordinary Shares|S|N|N|100|N|N
@@ -1717,10 +1713,12 @@ EXYNW|Exyn Technologies, Inc. - Warrant|S|N|N|100|N|N
 EYE|National Vision Holdings, Inc. - Common Stock|Q|N|N|100|N|N
 EYEG|AB Corporate Bond ETF|G|N|N|100|Y|N
 EYPT|EyePoint, Inc. - Common Stock|G|N|N|100|N|N
+EZAI|AlphaDroid NextGen Defensive Momentum ETF|G|N|N|100|Y|N
 EZGO|EZGO Technologies Ltd. - Ordinary Shares|S|N|N|100|N|N
 EZMO|AlphaDroid Broad Markets Momentum ETF|G|N|N|100|Y|N
 EZPW|EZCORP, Inc. - Class A Non-Voting Common Stock|Q|N|N|100|N|N
 EZRO|AlphaDroid Defensive Sector Rotation ETF|G|N|N|100|Y|N
+EZSX|AlphaDroid Sweet 16 Stocks & Defensive Asset Rotation ETF|G|N|N|100|Y|N
 FA|First Advantage Corporation - Common Stock|Q|N|N|100|N|N
 FAAA|Fidelity AAA CLO ETF|G|N|N|100|Y|N
 FAAR|First Trust Alternative Absolute Return Strategy ETF|G|N|N|100|Y|N
@@ -1810,7 +1808,7 @@ FERAR|Fifth Era Acquisition Corp I - Rights|G|N|N|100|N|N
 FERAU|Fifth Era Acquisition Corp I - Units|G|N|N|100|N|N
 FEUZ|First Trust Eurozone AlphaDEX ETF|G|N|N|100|Y|N
 FEX|First Trust Large Cap Core AlphaDEX Fund|G|N|N|100|Y|N
-FFAI|Faraday Future Intelligent Electric Inc. - Class A Common Stock|S|N|N|100|N|N
+FFAI|Faraday Future Intelligent Electric Inc. - Class A Common Stock|S|N|D|100|N|N
 FFBC|First Financial Bancorp. - Common Stock|Q|N|N|100|N|N
 FFIN|First Financial Bankshares, Inc. - Common Stock|Q|N|N|100|N|N
 FFIV|F5, Inc. - Common Stock|Q|N|N|40|N|N
@@ -2688,7 +2686,6 @@ JANX|Janux Therapeutics, Inc. - Common Stock|G|N|N|100|N|N
 JAPN|Horizon Kinetics Japan Owner Operator ETF|G|N|N|100|Y|N
 JATT|JATT II Acquisition Corp - Ordinary Shares|G|N|N|100|N|N
 JAZZ|Jazz Pharmaceuticals plc - Ordinary Shares|Q|N|N|100|N|N
-JBDI|JBDI Holdings Limited - Class A Ordinary Shares|S|N|N|100|N|N
 JBHT|J.B. Hunt Transport Services, Inc. - Common Stock|Q|N|N|100|N|N
 JBIO|Jade Biosciences, Inc. - Common Stock|S|N|N|100|N|N
 JBLU|JetBlue Airways Corporation - Common Stock|Q|N|N|100|N|N
@@ -2816,7 +2813,7 @@ KRNY|Kearny Financial - Common Stock|Q|N|N|100|N|N
 KROP|Global X AgTech & Food Innovation ETF|G|N|N|100|Y|N
 KROS|Keros Therapeutics, Inc. - common stock|G|N|N|100|N|N
 KRRO|Korro Bio, Inc. - Common Stock|S|N|N|100|N|N
-KRSA|Korsana Biosciences, Inc. - Common Stock|S|N|N|100|N|N
+KRSA|Korsana Biosciences, Inc. - Ordinary Shares|S|N|N|100|N|N
 KRT|Karat Packaging Inc. - Common Stock|Q|N|N|100|N|N
 KRUS|Kura Sushi USA, Inc. - Class A Common Stock|G|N|N|100|N|N
 KRYS|Krystal Biotech, Inc. - Common Stock|Q|N|N|40|N|N
@@ -3439,7 +3436,7 @@ NIU|Niu Technologies - American Depositary Shares|G|N|N|100|N|N
 NIVF|NewGenIvf Group Limited - Class A Ordinary Shares|S|N|N|100|N|N
 NIVFW|NewGenIvf Group Limited - Warrants|S|N|N|100|N|N
 NIXT|Research Affiliates Deletions ETF|G|N|N|100|Y|N
-NIXX|Nixxy, Inc. - Common Stock|S|N|D|100|N|N
+NIXX|Nixxy, Inc. - Common Stock|S|N|N|100|N|N
 NKLR|Terra Innovatum Global N.V. - Ordinary shares|G|N|N|100|N|N
 NKSH|National Bankshares, Inc. - Common Stock|S|N|N|100|N|N
 NKTR|Nektar Therapeutics - Common Stock|S|N|N|100|N|N
@@ -3644,8 +3641,8 @@ OMCL|Omnicell, Inc. - Common Stock|Q|N|N|100|N|N
 OMDA|Omada Health, Inc. - Common Stock|Q|N|N|100|N|N
 OMER|Omeros Corporation - Common Stock|G|N|N|100|N|N
 OMEX|Odyssey Marine Exploration, Inc. - Common Stock|S|N|N|100|N|N
-OMH|Ohmyhome Limited - Class A Ordinary Shares|S|N|N|100|N|N
 OMSE|OMS Energy Technologies Inc. - Ordinary Shares|S|N|N|100|N|N
+OMSW|Ohmyswift Limited - Class A Ordinary Shares|S|N|N|100|N|N
 ON|ON Semiconductor Corporation - Common Stock|Q|N|N|100|N|N
 ONB|Old National Bancorp - Common Stock|Q|N|N|100|N|N
 ONBPO|Old National Bancorp - Depositary Shares, Each Representing a 1/40th Interest in a Share of Series C Preferred Stock|Q|N|N|100|N|N
@@ -4270,6 +4267,7 @@ RIME|Algorhythm Holdings, Inc. - Common Stock|S|N|D|100|N|N
 RING|iShares MSCI Global Gold Miners ETF|G|N|N|100|Y|N
 RINT|Russell Investments International Developed Equity ETF|G|N|N|100|Y|N
 RIOT|Riot Platforms, Inc. - Common Stock|S|N|N|100|N|N
+RITR|Reitar Logtech Holdings Limited - Class A Ordinary Shares|S|N|N|100|N|N
 RIVN|Rivian Automotive, Inc. - Class A Common Stock|Q|N|N|100|N|N
 RJET|Republic Airways Holdings Inc. - Common Stock|Q|N|N|100|N|N
 RKDA|Arcadia Biosciences, Inc. - Common Stock|S|N|D|100|N|N
@@ -4552,7 +4550,6 @@ SLBT|SL Science Holding Limited - Ordinary Shares|G|N|N|100|N|N
 SLDB|Solid Biosciences Inc. - Common Stock|Q|N|N|100|N|N
 SLDE|Slide Insurance Holdings, Inc. - Common Stock|Q|N|N|100|N|N
 SLDP|Solid Power, Inc. - Class A Common Stock|Q|N|N|100|N|N
-SLDPW|Solid Power, Inc. - Warrant|Q|N|N|100|N|N
 SLGB|Smart Logistics Global Limited - Class A Ordinary Shares|S|N|D|100|N|N
 SLGL|Sol-Gel Technologies Ltd. - Ordinary Shares|S|N|N|100|N|N
 SLM|SLM Corporation - Common Stock|Q|N|N|100|N|N
@@ -4683,7 +4680,7 @@ SRET|Global X SuperDividend REIT ETF|G|N|N|100|Y|N
 SRPT|Sarepta Therapeutics, Inc. - Common Stock|Q|N|N|100|N|N
 SRRK|Scholar Rock Holding Corporation - Common Stock|Q|N|N|100|N|N
 SRTA|Strata Critical Medical, Inc. - Class A Common Stock|S|N|N|100|N|N
-SRTM|Stratum Holdings Corp. - Common Stock|S|N|D|100|N|N
+SRTM|Stratum Holdings Corp. - Common Stock|S|N|N|100|N|N
 SRTS|Sensus Healthcare, Inc. - Common Stock|S|N|N|100|N|N
 SRZN|Surrozen, Inc. - Common Stock|S|N|N|100|N|N
 SSAC|SPACSphere Acquisition Corp. - Class A Ordinary Shares|G|N|N|100|N|N
@@ -5130,7 +5127,7 @@ UPGR|Xtrackers US Green Infrastructure Select Equity ETF|G|N|N|100|Y|N
 UPLD|Upland Software, Inc. - Common Stock|G|N|D|100|N|N
 UPST|Upstart Holdings, Inc. - Common stock|Q|N|N|100|N|N
 UPWK|Upwork Inc. - Common Stock|Q|N|N|100|N|N
-UPXI|Upexi, Inc. - Common Stock|S|N|N|100|N|N
+UPXI|Upexi, Inc. - Common Stock|S|N|D|100|N|N
 URBN|Urban Outfitters, Inc. - Common Stock|Q|N|N|100|N|N
 URGN|UroGen Pharma Ltd. - Ordinary Shares|G|N|N|100|N|N
 URNJ|Sprott Junior Uranium Miners ETF|G|N|N|100|Y|N
@@ -5601,5 +5598,6 @@ ZXYZ.A|Nasdaq Symbology Test Common Stock|Q|Y|N|100|N|N
 ZXZZT|NASDAQ TEST STOCK|G|Y|N|100|N|N
 ZYBT|Zhengye Biotechnology Holding Limited - Class A Ordinary Shares|S|N|N|100|N|N
 ZYME|Zymeworks Inc. - Common Stock|Q|N|N|100|N|N
+ZYMX|JBDI Holdings Limited - Class A Ordinary Shares|S|N|N|100|N|N
 ZYN|PTL LTD - Class A Ordinary Shares|S|N|N|100|N|N
-File Creation Time: 1207202618:01|||||||
+File Creation Time: 1208202618:01|||||||

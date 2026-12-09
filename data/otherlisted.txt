@@ -3124,6 +3124,7 @@ HESM|Hess Midstream LP Class A Representing Limited Partner Interests|N|HESM|N|1
 HEWJ|iShares Currency Hedged MSCI Japan ETF|P|HEWJ|Y|100|N|HEWJ
 HEZU|iShares Currency Hedged MSCI Eurozone ETF|P|HEZU|Y|100|N|HEZU
 HF|DGA Core Plus Absolute Return ETF|N|HF|Y|100|N|HF
+HFA|NAA Allocation ETF|Z|HFA|Y|100|N|HFA
 HFEQ|Unlimited HFEQ Equity Long/Short ETF|N|HFEQ|Y|100|N|HFEQ
 HFGM|Unlimited HFGM Global Macro ETF|N|HFGM|Y|100|N|HFGM
 HFGO|Hartford Large Cap Growth ETF|Z|HFGO|Y|100|N|HFGO
@@ -4591,6 +4592,7 @@ MYE|Myers Industries, Inc. Common Stock|N|MYE|N|100|N|MYE
 MYI|Blackrock MuniYield Quality Fund III, Inc Common Stock|N|MYI|N|100|N|MYI
 MYLD|Cambria Micro and SmallCap Shareholder Yield ETF|Z|MYLD|Y|100|N|MYLD
 MYN|Blackrock MuniYield New York Quality Fund, Inc.Common Stock|N|MYN|N|100|N|MYN
+MYND|Mynd.ai, Inc. American Depositary Shares, each representing seventy-five (75) Class A Ordinary Shares|A|MYND|N|100|N|MYND
 MYO|Myomo Inc. Common Stock|A|MYO|N|100|N|MYO
 MYY|ProShares Short MidCap400|P|MYY|Y|100|N|MYY
 MZYX|MOZAYYX Acquisition Corp. Class A Ordinary Shares|N|MZYX|N|100|N|MZYX
@@ -5942,6 +5944,7 @@ SCE$M|SCE Trust VII 7.50% Trust Preference Securities|N|SCEpM|N|100|N|SCE-M
 SCE$N|SCE Trust VIII 6.95% Trust Preference Securities|N|SCEpN|N|100|N|SCE-N
 SCEC|Sterling Capital Enhanced Core Bond ETF|Z|SCEC|Y|100|N|SCEC
 SCEP|Sterling Capital Hedged Equity Premium Income ETF|Z|SCEP|Y|100|N|SCEP
+SCFL|Sterling Capital Large Cap Value Focused Factor ETF|Z|SCFL|Y|100|N|SCFL
 SCHA|Schwab U.S. Small-Cap ETF|P|SCHA|Y|100|N|SCHA
 SCHB|Schwab U.S. Broad Market ETF|P|SCHB|Y|100|N|SCHB
 SCHC|Schwab International Small-Cap Equity ETF|P|SCHC|Y|100|N|SCHC
@@ -5977,14 +5980,17 @@ SCM|Stellus Capital Investment Corporation Common Stock|N|SCM|N|100|N|SCM
 SCMB|Schwab Municipal Bond ETF|P|SCMB|Y|100|N|SCMB
 SCMC|Sterling Capital Multi-Strategy Income ETF|Z|SCMC|Y|100|N|SCMC
 SCMY|Corgi U.S. Small-Cap 15% Structured Buffer ETF - May Series|Z|SCMY|Y|100|N|SCMY
+SCNC|Sterling Capital North Carolina Intermediate Tax-Free ETF|Z|SCNC|Y|100|N|SCNC
 SCNM|Sterling Capital National Municipal Bond ETF|Z|SCNM|Y|100|N|SCNM
 SCO|ProShares UltraShort Bloomberg Crude Oil|P|SCO|Y|100|N|SCO
 SCOP|Sprott Physical Copper Trust Units|P|SCOP|Y|100|N|SCOP
 SCOW|Pacer S&P SmallCap 600 Quality FCF Aristocrats ETF|Z|SCOW|Y|100|N|SCOW
 SCSB|Sterling Capital Short Duration Bond ETF|Z|SCSB|Y|100|N|SCSB
 SCSE|Corgi U.S. Small-Cap 15% Structured Buffer ETF - September Series|Z|SCSE|Y|100|N|SCSE
+SCSV|Sterling Capital Small Cap Value ETF|Z|SCSV|Y|100|N|SCSV
 SCUB|Sterling Capital Ultra Short Bond ETF|Z|SCUB|Y|100|N|SCUB
 SCUS|Schwab Ultra-Short Income ETF|P|SCUS|Y|100|N|SCUS
+SCVA|Sterling Capital Virginia Intermediate Tax-Free ETF|Z|SCVA|Y|100|N|SCVA
 SCYB|Schwab High Yield Bond ETF|P|SCYB|Y|100|N|SCYB
 SD|SandRidge Energy, Inc. Common Stock|N|SD|N|100|N|SD
 SDCI|USCF SummerHaven Dynamic Commodity Strategy No K-1 Fund|P|SDCI|Y|100|N|SDCI
@@ -6180,6 +6186,7 @@ SMCP|SMART Mid Cap ETF|P|SMCP|Y|100|N|SMCP
 SMCY|YieldMax SMCI Option Income Strategy ETF|P|SMCY|Y|100|N|SMCY
 SMDC|Nomura Small and Mid Cap ETF|P|SMDC|Y|100|N|SMDC
 SMDD|UltraPro Short MidCap400|P|SMDD|Y|100|N|SMDD
+SMDS|DS Smith plc American Depositary Shares, each representing five (5) ordinary shares|N|SMDS|N|100|N|SMDS
 SMDV|ProShares Russell 2000 Dividend Growers ETF|Z|SMDV|Y|100|N|SMDV
 SMDX|Intech S&P Small-Mid Cap Diversified Alpha ETF|P|SMDX|Y|100|N|SMDX
 SMFG|Sumitomo Mitsui Financial Group Inc Unsponsored American Depositary Shares (Japan)|N|SMFG|N|100|N|SMFG
@@ -7703,4 +7710,4 @@ ZZZTA|TXSE Test Stk 1 Common Stock|F|ZZZTA|N|10|Y|ZZZTA
 ZZZTE|TXSE Test Stk 2 ETF|F|ZZZTE|Y|100|Y|ZZZTE
 ZZZTT|ETF|F|ZZZTT|Y|100|Y|ZZZTT
 ZZZTX|TXSE Test Stk 5 Common Stock|F|ZZZTX|N|40|Y|ZZZTX
-File Creation Time: 1207202618:01||||||
+File Creation Time: 1208202618:01||||||
