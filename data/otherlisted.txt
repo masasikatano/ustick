@@ -3730,6 +3730,7 @@ JHI|John Hancock Investors Trust Common Stock|N|JHI|N|100|N|JHI
 JHID|John Hancock International High Dividend ETF|P|JHID|Y|100|N|JHID
 JHLN|John Hancock Global Senior Loan ETF|P|JHLN|Y|100|N|JHLN
 JHMB|John Hancock Mortgage-Backed Securities ETF|P|JHMB|Y|100|N|JHMB
+JHMC|John Hancock Multi Asset Credit ETF|P|JHMC|Y|100|N|JHMC
 JHMD|John Hancock Multifactor Developed International ETF|P|JHMD|Y|100|N|JHMD
 JHML|John Hancock Multifactor Large Cap ETF|P|JHML|Y|100|N|JHML
 JHMM|John Hancock Multifactor Mid Cap ETF|P|JHMM|Y|100|N|JHMM
@@ -5495,6 +5496,7 @@ QBSF|AllianzIM U.S. Equity Buffer15 ETF|Z|QBSF|Y|100|N|QBSF
 QBSV|AllianzIM U.S Equity Buffer5 ETF|Z|QBSV|Y|100|N|QBSV
 QBTX|Tradr 2X Long QBTS Daily ETF|Z|QBTX|Y|100|N|QBTX
 QBUL|TrueShares Quarterly Bull Hedge ETF|Z|QBUL|Y|100|N|QBUL
+QC|Roundhill Quantum Computing ETF|Z|QC|Y|100|N|QC
 QCAP|FT Vest Nasdaq-100 Conservative Buffer ETF - April|Z|QCAP|Y|100|N|QCAP
 QCJA|FT Vest Nasdaq-100 Conservative Buffer ETF - January|Z|QCJA|Y|100|N|QCJA
 QCJL|FT Vest Nasdaq-100 Conservative Buffer ETF - July|Z|QCJL|Y|100|N|QCJL
@@ -6436,6 +6438,7 @@ STOX|Horizon Core Equity ETF|Z|STOX|Y|100|N|STOX
 STPZ|PIMCO 1-5 Year U.S. TIPS Index Exchange-Traded Fund|P|STPZ|Y|100|N|STPZ
 STRN|SMART Trend 25 ETF|P|STRN|Y|100|N|STRN
 STRW|Strawberry Fields REIT, Inc. Common Stock|A|STRW|N|100|N|STRW
+STSY|iShares Systematic Treasury Active ETF|Z|STSY|Y|100|N|STSY
 STT|State Street Corporation Common Stock|N|STT|N|100|N|STT
 STT$G|State Street Corporation Depositary shares, each representing a 1/4,000th ownership interest in a share of Fixed-to-Floating Rate Non-Cumulative|N|STTpG|N|100|N|STT-G
 STUB|StubHub Holdings, Inc. Class A Common Stock|N|STUB|N|100|N|STUB
@@ -7359,6 +7362,7 @@ WPAC.U|White Pearl Acquisition Corp. Units, each consisting of one Class A ordin
 WPC|W. P. Carey Inc. REIT|N|WPC|N|100|N|WPC
 WPM|Wheaton Precious Metals Corp Common Shares (Canada)|N|WPM|N|100|N|WPM
 WPP|WPP plc American Depositary Shares|N|WPP|N|100|N|WPP
+WQLC|Wermers Quantitative U.S. Large Cap ETF|P|WQLC|Y|100|N|WQLC
 WQTM|WisdomTree Quantum Computing Fund|Z|WQTM|Y|100|N|WQTM
 WR|Corgi U.S. War Machine ETF|Z|WR|Y|100|N|WR
 WRB|W.R. Berkley Corporation Common Stock|N|WRB|N|100|N|WRB
@@ -7711,4 +7715,4 @@ ZZZTA|TXSE Test Stk 1 Common Stock|F|ZZZTA|N|10|Y|ZZZTA
 ZZZTE|TXSE Test Stk 2 ETF|F|ZZZTE|Y|100|Y|ZZZTE
 ZZZTT|ETF|F|ZZZTT|Y|100|Y|ZZZTT
 ZZZTX|TXSE Test Stk 5 Common Stock|F|ZZZTX|N|40|Y|ZZZTX
-File Creation Time: 1209202618:01||||||
+File Creation Time: 1210202618:01||||||
