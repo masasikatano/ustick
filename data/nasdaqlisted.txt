@@ -85,7 +85,7 @@ ACRV|Acrivon Therapeutics, Inc. - Common Stock|G|N|N|100|N|N
 ACSP|ProShares S&P 500 Autocallable Income ETF|G|N|N|100|Y|N
 ACT|Enact Holdings, Inc. - Common Stock|Q|N|N|100|N|N
 ACTG|Acacia Research Corporation - Common Stock|Q|N|N|100|N|N
-ACTU|Actuate Therapeutics, Inc. - Common stock|G|N|D|100|N|N
+ACTU|Actuate Therapeutics, Inc. - Common stock|S|N|D|100|N|N
 ACWI|iShares MSCI ACWI ETF|G|N|N|100|Y|N
 ACWX|iShares MSCI ACWI ex U.S. ETF|G|N|N|100|Y|N
 ACXP|Acurx Pharmaceuticals, Inc. - Common Stock|S|N|N|100|N|N
@@ -244,9 +244,6 @@ ALGS|Aligos Therapeutics, Inc. - Common stock|S|N|N|100|N|N
 ALGT|Allegiant Travel Company - Common Stock|Q|N|N|100|N|N
 ALHC|Alignment Healthcare, Inc. - Common Stock|Q|N|N|100|N|N
 ALIL|Argent Focused Small Cap ETF|G|N|N|100|Y|N
-ALIS|Calisa Acquisition Corp - Ordinary shares|G|N|N|100|N|N
-ALISR|Calisa Acquisition Corp - Right|G|N|N|100|N|N
-ALISU|Calisa Acquisition Corp - Units|G|N|N|100|N|N
 ALKS|Alkermes plc - Ordinary Shares|Q|N|N|100|N|N
 ALKT|Alkami Technology, Inc. - Common Stock|Q|N|N|100|N|N
 ALLO|Allogene Therapeutics, Inc. - Common Stock|Q|N|N|100|N|N
@@ -1417,6 +1414,7 @@ DHCNI|Diversified Healthcare Trust  - 5.625% Senior Notes due 2042|Q|N|N|100|N|N
 DHCNL|Diversified Healthcare Trust  - 6.25% Senior Notes Due 2046|Q|N|N|100|N|N
 DIBS|1stdibs.com, Inc. - Common Stock|G|N|N|100|N|N
 DIOD|Diodes Incorporated - Common Stock|Q|N|N|100|N|N
+DIRT|Northern Trust Rare Earth & Critical Metals ETF|G|N|N|100|Y|N
 DIVD|Altrius Global Dividend ETF|G|N|N|100|Y|N
 DJCO|Daily Journal Corp. (S.C.) - Common Stock|S|N|N|40|N|N
 DJT|Trump Media & Technology Group Corp. - Common Stock|G|N|N|100|N|N
@@ -1562,7 +1560,7 @@ EFRA|iShares Environmental Infrastructure and Industrials ETF|G|N|N|100|Y|N
 EFSC|Enterprise Financial Services Corporation - Common Stock|Q|N|N|100|N|N
 EFSCP|Enterprise Financial Services Corporation - Depositary Shares Each Representing a 1/40th Interest in a Share of 5% Fixed Rate Non-Cumulative Perpetual Preferred Stock, Series A|Q|N|N|100|N|N
 EFSI|Eagle Financial Services Inc - Common Stock|S|N|N|100|N|N
-EFTY|Etoiles Capital Group Co., Ltd. - Common Stock|S|N|N|100|N|N
+EFTY|Etoiles Capital Group Co., Ltd. - Common Stock|S|N|D|100|N|N
 EGAN|eGain Corporation - Common Stock|S|N|N|100|N|N
 EGBN|Eagle Bancorp, Inc. - Common Stock|S|N|N|100|N|N
 EGGQ|NestYield Visionary ETF|G|N|N|100|Y|N
@@ -2244,10 +2242,12 @@ GUER|Guerrilla RF, Inc. - Common Stock|S|N|N|100|N|N
 GURE|Gulf Resources, Inc. - Common Stock|S|N|N|100|N|N
 GUSE|Goldman Sachs Enhanced U.S. Equity ETF|G|N|N|100|Y|N
 GUTS|Fractyl Health, Inc. - Common Stock|G|N|D|100|N|N
+GVAI|Goodvision AI Holding Limited - Class A Ordinary shares|G|N|N|100|N|N
 GVH|Globavend Holdings Limited - Ord Shares|S|N|N|100|N|N
 GVLE|Goldman Sachs Value Opportunities ETF|G|N|N|100|Y|N
 GWAV|Greenwave Technology Solutions, Inc. - Common Stock|S|N|N|100|N|N
 GWRS|Global Water Resources, Inc. - common stock|G|N|N|100|N|N
+GWTT|Northern Trust US Gigawatt ETF|G|N|N|100|Y|N
 GXAI|Gaxos.ai Inc. - Common Stock|S|N|D|100|N|N
 GXDW|Global X Dorsey Wright Thematic ETF|G|N|N|100|Y|N
 GYGY|Game Your Game, Inc. - Common Stock|S|N|D|100|N|N
@@ -2596,7 +2596,6 @@ INTS|Intensity Therapeutics, Inc. - Common Stock|S|N|N|100|N|N
 INTU|Intuit Inc. - Common Stock|Q|N|N|40|N|N
 INTW|GraniteShares 2x Long INTC Daily ETF|G|N|N|100|Y|N
 INTZ|Intrusion Inc. - Common Stock|S|N|D|100|N|N
-INV|Innventure, Inc. - Common Stock|G|N|D|100|N|N
 INVA|Innoviva, Inc. - Common Stock|Q|N|N|100|N|N
 INVE|INVE Technologies, Inc. - Common Stock|S|N|N|100|N|N
 INVZ|Innoviz Technologies Ltd. - Ordinary shares|S|N|D|100|N|N
@@ -3574,7 +3573,7 @@ NXTG|First Trust Indxx NextG ETF|G|N|N|100|Y|N
 NXTS|Nexentis Technologies Inc. - Common Stock|S|N|N|100|N|N
 NXTT|Next Technology Holding Inc. - Ordinary Shares|S|N|N|100|N|N
 NYAX|Nayax Ltd. - Ordinary Shares|Q|N|N|100|N|N
-NYXH|Nyxoah SA - Ordinary Shares|G|N|N|100|N|N
+NYXH|Nyxoah SA - Ordinary Shares|G|N|D|100|N|N
 NZAC|State Street SPDR MSCI ACWI Climate Paris Aligned ETF|G|N|N|100|Y|N
 OABI|OmniAb, Inc. - Common Stock|G|N|N|100|N|N
 OABIW|OmniAb, Inc. - Warrant|S|N|N|100|N|N
@@ -4218,7 +4217,6 @@ REAX|Real REMAX Group Inc. - Common Stock|S|N|N|100|N|N
 REBN|Reborn Coffee, Inc. - Common Stock|S|N|H|100|N|N
 RECT|Rectitude Holdings Ltd - Ordinary Shares|S|N|N|100|N|N
 REFI|Chicago Atlantic Real Estate Finance, Inc. - Common Stock|G|N|N|100|N|N
-REFR|Research Frontiers Incorporated - Common Stock|S|N|D|100|N|N
 REG|Regency Centers Corporation - Common Stock|Q|N|N|100|N|N
 REGCO|Regency Centers Corporation - 5.875% Series B Cumulative Redeemable Preferred Stock|Q|N|N|100|N|N
 REGCP|Regency Centers Corporation - 6.25% Series A Cumulative Redeemable Preferred Stock|Q|N|N|100|N|N
@@ -4367,7 +4365,7 @@ RXRX|Recursion Pharmaceuticals, Inc. - Class A Common Stock|Q|N|N|100|N|N
 RXST|RxSight, Inc. - Common Stock|G|N|N|100|N|N
 RXT|Rackspace Technology, Inc. - Common Stock|Q|N|N|100|N|N
 RYAAY|Ryanair Holdings plc - American Depositary Shares, each representing five Ordinary Shares|Q|N|N|100|N|N
-RYET|Ruanyun Edai Technology Inc. - Ordinary shares|S|N|D|100|N|N
+RYET|Ruanyun Edai Technology Inc. - Class A Ordinary Shares|S|N|D|100|N|N
 RYM|RYTHM, Inc. - Common Stock|S|N|N|100|N|N
 RYOJ|rYojbaba Co., Ltd. - Common Shares|S|N|N|100|N|N
 RYTM|Rhythm Pharmaceuticals, Inc. - Common Stock|G|N|N|100|N|N
@@ -5565,7 +5563,7 @@ ZCMD|Zhongchao Inc. - Class A Ordinary Shares|S|N|N|100|N|N
 ZCZZT|Tick Pilot Test Stock Class C |G|Y|N|100|N|N
 ZD|Ziff Davis, Inc. - Common Stock|Q|N|N|100|N|N
 ZDAI|DirectBooking Technology Co., Ltd. - Class A Ordinary Shares|S|N|N|100|N|N
-ZENA|ZenaTech, Inc. - Common Stock|S|N|N|100|N|N
+ZENA|ZenaTech, Inc. - Common Stock|S|N|D|100|N|N
 ZEO|Zeo Energy Corporation - Class A Common Stock|S|N|D|100|N|N
 ZEOWW|Zeo Energy Corporation - Warrants|S|N|N|100|N|N
 ZG|Zillow Group, Inc. - Class A Common Stock|Q|N|N|100|N|N
@@ -5605,4 +5603,4 @@ ZYBT|Zhengye Biotechnology Holding Limited - Class A Ordinary Shares|S|N|N|100|N
 ZYME|Zymeworks Inc. - Common Stock|Q|N|N|100|N|N
 ZYMX|JBDI Holdings Limited - Class A Ordinary Shares|S|N|N|100|N|N
 ZYN|PTL LTD - Class A Ordinary Shares|S|N|N|100|N|N
-File Creation Time: 1210202618:01|||||||
+File Creation Time: 1211202618:01|||||||
