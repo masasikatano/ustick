@@ -633,7 +633,7 @@ BETR|Better Home & Finance Holding Company - Class A Common Stock|G|N|D|100|N|N
 BETRW|Better Home & Finance Holding Company - Warrant|G|N|D|100|N|N
 BFC|Bank First Corporation - Common Stock|S|N|N|100|N|N
 BFLX|iShares Flexible Equity Active ETF|G|N|N|100|Y|N
-BFRG|Bullfrog AI Holdings, Inc. - Common Stock|S|N|D|100|N|N
+BFRG|Bullfrog AI Holdings, Inc. - Common Stock|S|N|N|100|N|N
 BFRGW|Bullfrog AI Holdings, Inc. - Warrants|S|N|N|100|N|N
 BFRI|Biofrontera Inc. - Common Stock|S|N|D|100|N|N
 BFST|Business First Bancshares, Inc. - Common Stock|Q|N|N|100|N|N
@@ -1018,7 +1018,7 @@ CEFA|Global X S&P Catholic Values Developed ex-U.S. ETF|G|N|N|100|Y|N
 CEG|Constellation Energy Corporation - Common Stock When-Issued|Q|N|N|40|N|N
 CELC|Celcuity Inc. - Common Stock|S|N|N|100|N|N
 CELH|Celsius Holdings, Inc. - Common Stock|S|N|N|100|N|N
-CELU|Celularity Inc. - Class A Common Stock|S|N|E|100|N|N
+CELU|Celularity Inc. - Class A Common Stock|S|N|H|100|N|N
 CELZ|Creative Medical Technology Holdings, Inc. - Common Stock|S|N|D|100|N|N
 CENN|Cenntro Inc. - Common Stock|S|N|N|100|N|N
 CENT|Central Garden & Pet Company - Common Stock|Q|N|N|100|N|N
@@ -1118,7 +1118,7 @@ CLBK|Columbia Financial, Inc. - Common Stock|Q|N|N|100|N|N
 CLBT|Cellebrite DI Ltd. - Ordinary Shares|Q|N|N|100|N|N
 CLDX|Celldex Therapeutics, Inc. - Common Stock|S|N|N|100|N|N
 CLFD|Clearfield, Inc. - Common Stock|G|N|N|100|N|N
-CLIK|Click Holdings Limited - Ordinary Share|S|N|N|100|N|N
+CLIK|Click Holdings Limited - Ordinary Share|S|N|D|100|N|N
 CLIR|ClearSign Technologies Corporation - Common Stock|S|N|N|100|N|N
 CLLS|Cellectis S.A. - American Depositary Shares|G|N|N|100|N|N
 CLMB|Climb Global Solutions, Inc. - Common Stock|G|N|N|100|N|N
@@ -1465,7 +1465,6 @@ DRH|Diamondrock Hospitality Company - Common Stock|Q|N|N|100|N|N
 DRIO|DarioHealth Corp. - Common Stock|S|N|N|100|N|N
 DRIV|Global X Autonomous & Electric Vehicles ETF|G|N|N|100|Y|N
 DRK|DarkHorse Technologies Inc. - Common Shares|S|N|N|100|N|N
-DRMA|Dermata Therapeutics, Inc. - Common Stock|S|N|D|100|N|N
 DRNZ|REX Drone ETF|G|N|N|100|Y|N
 DRS|Leonardo DRS, Inc. - Common Stock|Q|N|N|100|N|N
 DRTG|WisdomTree Structured Gold Fund|G|N|N|100|Y|N
@@ -1991,7 +1990,6 @@ FTXO|First Trust Nasdaq Bank ETF|G|N|N|100|Y|N
 FTXR|First Trust Nasdaq Transportation ETF|G|N|N|100|Y|N
 FUFU|BitFuFu Inc. - Class A Ordinary Shares|S|N|N|100|N|N
 FUFUW|BitFuFu Inc. - Warrant|S|N|N|100|N|N
-FULC|Fulcrum Therapeutics, Inc. - Common Stock|G|N|N|100|N|N
 FULT|Fulton Financial Corporation - Common Stock|Q|N|N|100|N|N
 FULTP|Fulton Financial Corporation - Depositary Shares Each Representing a 1/40th Interest in a Share of Fixed Rate Non-Cumulative Perpetual Preferred Stock, Series A|Q|N|N|100|N|N
 FUNC|First United Corporation - Common Stock|Q|N|N|100|N|N
@@ -2734,7 +2732,7 @@ JRVR|James River Group Holdings, Inc. - Common Stock|Q|N|N|100|N|N
 JSM|Navient LLC - 6% Senior Notes due December 15, 2043|Q|N|N|100|N|N
 JSMD|Janus Henderson Small/Mid Cap Growth Alpha ETF|G|N|N|100|Y|N
 JSML|Janus Henderson Small Cap Growth Alpha ETF|G|N|N|100|Y|N
-JSPR|Jasper Therapeutics, Inc. - Class A Common Stock|S|N|D|100|N|N
+JSPR|Jasper Therapeutics, Inc. - Class A Common Stock|S|N|N|100|N|N
 JTAI|Jet.AI Inc. - Common Stock|S|N|N|100|N|N
 JTEK|JPMorgan U.S. Tech Leaders ETF|G|N|N|100|Y|N
 JTTT|JATT III Acquisition Corp - Ordinary Shares|S|N|N|100|N|N
@@ -3636,7 +3634,7 @@ OLB|The OLB Group, Inc. - Common Stock|S|N|D|100|N|N
 OLED|Universal Display Corporation - Common Stock|Q|N|N|100|N|N
 OLLI|Ollie's Bargain Outlet Holdings, Inc. - Common Stock|G|N|N|100|N|N
 OLMA|Olema Oncology, Inc. - Common Stock|Q|N|N|100|N|N
-OLOX|Olenox Industries Inc. - Common Stock|S|N|N|100|N|N
+OLOX|Olenox Industries Inc. - Common Stock|S|N|D|100|N|N
 OM|Outset Medical, Inc. - Common Stock|Q|N|N|100|N|N
 OMAB|Grupo Aeroportuario del Centro Norte S.A.B. de C.V. - American Depositary Shares each representing 8 Series B shares|Q|N|N|100|N|N
 OMCL|Omnicell, Inc. - Common Stock|Q|N|N|100|N|N
@@ -3946,7 +3944,7 @@ PONOR|Pono Capital Four, Inc. - Rights|G|N|N|100|N|N
 PONOU|Pono Capital Four, Inc. - Units|G|N|N|100|N|N
 PONY|Pony AI Inc. - American Depositary Shares|Q|N|N|100|N|N
 POOL|Pool Corporation - Common Stock|Q|N|N|100|N|N
-POWB|PowerBank Corporation - Common Stock|S|N|D|100|N|N
+POWB|PowerBank Corporation - Common Stock|S|N|N|100|N|N
 POWI|Power Integrations, Inc. - Common Stock|Q|N|N|100|N|N
 POWL|Powell Industries, Inc. - Common Stock|Q|N|N|100|N|N
 POWW|Outdoor Holding Company - Common Stock|S|N|N|100|N|N
@@ -4211,7 +4209,7 @@ RDZN|Roadzen, Inc. - Ordinary Shares|G|N|N|100|N|N
 RDZNW|Roadzen, Inc. - Warrants|S|N|N|100|N|N
 REAL|The RealReal, Inc. - Common Stock|Q|N|N|100|N|N
 REAX|Real REMAX Group Inc. - Common Stock|S|N|N|100|N|N
-REBN|Reborn Coffee, Inc. - Common Stock|S|N|H|100|N|N
+REBN|Reborn Coffee, Inc. - Common Stock|S|N|D|100|N|N
 RECT|Rectitude Holdings Ltd - Ordinary Shares|S|N|N|100|N|N
 REFI|Chicago Atlantic Real Estate Finance, Inc. - Common Stock|G|N|N|100|N|N
 REG|Regency Centers Corporation - Common Stock|Q|N|N|100|N|N
@@ -4561,6 +4559,7 @@ SLQD|iShares 0-5 Year Investment Grade Corporate Bond ETF|G|N|N|100|Y|N
 SLRC|SLR Investment Corp. - Closed End Fund|Q|N|N|100|N|N
 SLS|SELLAS Life Sciences Group, Inc.  - Common Stock|S|N|N|100|N|N
 SLSN|Solesence, Inc. - Common stock|S|N|N|100|N|N
+SLTE|Slate Medicines, Inc. - Common Stock|G|N|N|100|N|N
 SLVO|ETRACS Silver Shares Covered Call ETNs due April 21, 2033|G|N|N|100|Y|N
 SLVR|Sprott Silver Miners & Physical Silver ETF|G|N|N|100|Y|N
 SLXN|Silexion Therapeutics Corp - Ordinary Shares|S|N|D|100|N|N
@@ -4968,7 +4967,7 @@ TRGSU|TRG Latin America Acquisitions Corp. - Units|G|N|N|100|N|N
 TRI|Thomson Reuters Corp - Common Shares|Q|N|N|100|N|N
 TRIB|Trinity Biotech plc - American Depositary Shares|Q|N|D|100|N|N
 TRIP|TripAdvisor, Inc. - Common Stock|Q|N|N|100|N|N
-TRLN|Treeline Biosciences, Inc.  - Common Stock|Q|N|D|100|N|N
+TRLN|Treeline Biosciences, Inc.  - Common Stock|Q|N|N|100|N|N
 TRMB|Trimble Inc. - Common Stock|Q|N|N|100|N|N
 TRMD|TORM plc - Class A Common Stock|Q|N|N|100|N|N
 TRMK|Trustmark Corporation - Common Stock|Q|N|N|100|N|N
@@ -5357,7 +5356,6 @@ WFRD|Weatherford International Corp - Common Stock|Q|N|N|100|N|N
 WGMI|CoinShares Bitcoin Mining and Digital Power ETF|G|N|N|100|Y|N
 WGS|GeneDx Holdings Corp. - Class A Common Stock|Q|N|N|100|N|N
 WHF|WhiteHorse Finance, Inc. - Closed End Fund|Q|N|N|100|N|N
-WHFCL|WhiteHorse Finance, Inc. - 7.875% Notes due 2028|Q|N|N|100|N|N
 WHLR|Wheeler Real Estate Investment Trust, Inc. - Common Stock|S|N|N|100|N|N
 WHLRD|Wheeler Real Estate Investment Trust, Inc. - Series D Cumulative Preferred Stock|S|N|N|100|N|N
 WHLRL|Wheeler Real Estate Investment Trust, Inc. - 7.00% Senior Subordinated Convertible Notes Due 2031|S|N|N|100|N|N
@@ -5385,6 +5383,7 @@ WLTH|Wealthfront Corporation - Common Stock|Q|N|N|100|N|N
 WMG|Warner Music Group Corp. - Class A Common Stock|Q|N|N|100|N|N
 WMT|Walmart Inc. - Common Stock|Q|N|N|100|N|N
 WNEB|Western New England Bancorp, Inc. - Common Stock|Q|N|N|100|N|N
+WNTN|Winton Managed Futures ETF|G|N|N|100|Y|N
 WNW|Meiwu Technology Company Limited - Ordinary Shares|S|N|N|100|N|N
 WOK|WORK Medical Technology Group LTD - Class A Ordinary Shares|S|N|N|100|N|N
 WOOD|iShares Global Timber & Forestry ETF|G|N|N|100|Y|N
@@ -5593,4 +5592,4 @@ ZYBT|Zhengye Biotechnology Holding Limited - Class A Ordinary Shares|S|N|N|100|N
 ZYME|Zymeworks Inc. - Common Stock|Q|N|N|100|N|N
 ZYMX|JBDI Holdings Limited - Class A Ordinary Shares|S|N|N|100|N|N
 ZYN|PTL LTD - Class A Ordinary Shares|S|N|N|100|N|N
-File Creation Time: 1214202618:01|||||||
+File Creation Time: 1215202618:01|||||||
