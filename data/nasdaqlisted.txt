@@ -538,7 +538,6 @@ AXON|Axon Enterprise, Inc. - Common Stock|Q|N|N|40|N|N
 AXSM|Axsome Therapeutics, Inc. - Common Stock|G|N|N|100|N|N
 AXTI|AXT Inc - Common Stock|Q|N|N|100|N|N
 AYA|Aya Gold & Silver Inc. - Common Shares|Q|N|N|100|N|N
-AYTU|Aytu BioPharma, Inc.  - Common Stock|S|N|N|100|N|N
 AZ|A2Z Cust2Mate Solutions Corp. - Common Shares|S|N|N|100|N|N
 AZI|Autozi Internet Technology (Global) Ltd. - Class A Ordinary Shares|S|N|N|100|N|N
 AZIO|Azio AI Holdings, Inc. - Common stock|S|N|D|100|N|N
@@ -626,6 +625,7 @@ BEEZ|Honeytree U.S. Equity ETF|G|N|N|100|Y|N
 BEG|Leverage Shares 2x Long BE Daily ETF|G|N|N|100|Y|N
 BELFA|Bel Fuse Inc. - Class A Common Stock|Q|N|N|100|N|N
 BELFB|Bel Fuse Inc. - Class B Common Stock|Q|N|N|100|N|N
+BELW|Airo Bellwether ETF|G|N|N|100|Y|N
 BENF|Beneficient - Class A Common Stock|S|N|D|100|N|N
 BENFW|Beneficient - Warrant|S|N|D|100|N|N
 BESO|GSR Crypto Core3 ETF|G|N|N|100|Y|N
@@ -1153,7 +1153,7 @@ CMTV|Community Bancorp.  - Common stock|S|N|N|100|N|N
 CNCK|Coincheck Group N.V. - Ordinary Shares|G|N|N|100|N|N
 CNCKW|Coincheck Group N.V. - Warrants|S|N|N|100|N|N
 CNDT|Conduent Incorporated - Common Stock|Q|N|N|100|N|N
-CNET|ZW Data Action Technologies Inc. - Common Stock|S|N|N|100|N|N
+CNET|ZW Data Action Technologies Inc. - Common Stock|S|N|D|100|N|N
 CNEY|CN Energy Group Inc. - Class A Ordinary Shares|S|N|D|100|N|N
 CNL|Collective Mining Ltd. - Common Stock|Q|N|N|100|N|N
 CNOB|ConnectOne Bancorp, Inc. - Common Stock|Q|N|N|100|N|N
@@ -1300,7 +1300,7 @@ CTOR|Citius Oncology, Inc.  - Common Stock|S|N|D|100|N|N
 CTRM|Castor Maritime Inc. - Common Shares|S|N|N|100|N|N
 CTRN|Citi Trends, Inc. - Common Stock|Q|N|N|100|N|N
 CTSH|Cognizant Technology Solutions Corporation - Class A Common Stock|Q|N|N|100|N|N
-CTSO|Cytosorbents Corporation - Common Stock|S|N|D|100|N|N
+CTSO|Cytosorbents Corporation - Common Stock|S|N|N|100|N|N
 CTW|CTW - Class A Ordinary Shares|S|N|N|100|N|N
 CTXR|Citius Pharmaceuticals, Inc. - Common Stock|S|N|D|100|N|N
 CTY|City Therapeutics, Inc. - Common Stock|G|N|N|100|N|N
@@ -1592,7 +1592,7 @@ ELUT|Elutia, Inc. - Class A Common Stock|S|N|D|100|N|N
 ELVA|Electrovaya Inc. - Common Shares|S|N|N|100|N|N
 ELVN|Enliven Therapeutics, Inc.  - Common Stock|Q|N|N|100|N|N
 ELVR|Elevra Lithium Limited - American Depository Shares|S|N|N|100|N|N
-ELWT|Elauwit Connection, Inc. - Common Stock|S|N|N|100|N|N
+ELWT|Elauwit Connection, Inc. - Common Stock|S|N|D|100|N|N
 EMAG|Emerging Markets AI Mag 3 ETF|G|N|N|100|Y|N
 EMAT|Evolution Metals & Technologies Corp. - Common Stock|G|N|N|100|N|N
 EMB|iShares J.P. Morgan USD Emerging Markets Bond ETF|G|N|N|100|Y|N
@@ -1816,6 +1816,7 @@ FFAI|Faraday Future Intelligent Electric Inc. - Class A Common Stock|S|N|D|100|N
 FFBC|First Financial Bancorp. - Common Stock|Q|N|N|100|N|N
 FFIN|First Financial Bankshares, Inc. - Common Stock|Q|N|N|100|N|N
 FFIV|F5, Inc. - Common Stock|Q|N|N|40|N|N
+FFM|Fairmount Biotech Opportunities Corp. - Class A Ordinary Shares|S|N|N|100|N|N
 FFR|FF EAI Robotics Ecosystem Inc. - Common Stock|S|N|N|100|N|N
 FFTT|Masonglory Limited - Class A Ordinary Shares|S|N|N|100|N|N
 FFUT|Fidelity Managed Futures ETF|G|N|N|100|Y|N
@@ -2391,7 +2392,7 @@ HUBCZ|Hub Cyber Security Ltd. - Warrant|S|N|D|100|N|N
 HUBG|Hub Group, Inc. - Class A Common Stock|Q|N|E|100|N|N
 HUCK|Huckleberry.ai, Inc. - Class B Common Stock|G|N|N|100|N|N
 HUDI|Huadi International Group Co., Ltd. - Ordinary Shares|S|N|N|100|N|N
-HUHU|HUHUTECH International Group Inc. - Ordinary Shares|S|N|N|100|N|N
+HUHU|HUHUTECH International Group Inc. - Ordinary Shares|S|N|D|100|N|N
 HUIZ|Huize Holding Limited - American Depositary Shares|G|N|N|100|N|N
 HUMA|Humacyte, Inc. - Common Stock|Q|N|D|100|N|N
 HURA|TuHURA Biosciences, Inc. - Common Stock|S|N|N|100|N|N
@@ -2546,7 +2547,7 @@ IMTX|Immatics N.V. - Ordinary Shares|S|N|N|100|N|N
 IMUX|Immunic, Inc.  - Common Stock|S|N|N|100|N|N
 IMVT|Immunovant, Inc.  - Common Stock|Q|N|N|100|N|N
 IMXI|International Money Express, Inc. - Common Stock|S|N|N|100|N|N
-INAB|IN8bio, Inc. - Common Stock|S|N|N|100|N|N
+INAB|IN8bio, Inc. - Common Stock|S|N|D|100|N|N
 INAC|Indigo Acquisition Corp. - Ordinary Shares|G|N|N|100|N|N
 INACR|Indigo Acquisition Corp. - Right|G|N|N|100|N|N
 INACU|Indigo Acquisition Corp. - Unit|G|N|N|100|N|N
@@ -2628,7 +2629,6 @@ IQQI|IncomeQ Nasdaq-100 Premium Income ETF|G|N|N|100|Y|N
 IQQQ|ProShares Nasdaq-100 High Income ETF|G|N|N|100|Y|N
 IQST|iQSTEL Inc. - Common Stock|S|N|D|100|N|N
 IRD|Opus Genetics, Inc. - Common Stock|S|N|N|100|N|N
-IRDM|Iridium Communications Inc - Common Stock|Q|N|N|100|N|N
 IREG|Leverage Shares 2X Long IREN Daily ETF|G|N|N|100|Y|N
 IREN|IREN Limited - Ordinary Shares|Q|N|N|100|N|N
 IRHO|Iron Horse Acquisitions II Corp. - Common Stock|G|N|N|100|N|N
@@ -2696,7 +2696,7 @@ JCTC|Jewett-Cameron Trading Company - Common Shares|S|N|N|100|N|N
 JD|JD.com, Inc. - American Depositary Shares|Q|N|N|100|N|N
 JDOC|JPMorgan Healthcare Leaders ETF|G|N|N|100|Y|N
 JDZG|JIADE LIMITED - Class A Ordinary Shares|S|N|N|100|N|N
-JEM|707 Cayman Holdings Limited - Ordinary Shares|S|N|N|100|N|N
+JEM|707 Cayman Holdings Limited - Class A Ordinary Shares|S|N|N|100|N|N
 JEMA|JPMorgan ActiveBuilders Emerging Markets Equity ETF|G|N|N|100|Y|N
 JEPQ|JPMorgan Nasdaq Equity Premium Income ETF|G|N|N|100|Y|N
 JF|J and Friends Holdings Limited - American Depositary Shares|G|N|N|100|N|N
@@ -2845,6 +2845,7 @@ LAND|Gladstone Land Corporation - Common Stock|G|N|N|100|N|N
 LANDO|Gladstone Land Corporation - 6.00% Series B Cumulative Redeemable Preferred Stock|G|N|N|100|N|N
 LANDP|Gladstone Land Corporation - 6.00% Series C Cumulative Redeemable Preferred Stock|G|N|N|100|N|N
 LARK|Landmark Bancorp Inc. - Common Stock|G|N|N|100|N|N
+LARSU|Laris Growth Acquisition Corp. - Units|G|N|N|100|N|N
 LASE|LASE Corp. - Common Stock|S|N|D|100|N|N
 LASR|nLIGHT, Inc. - Common Stock|Q|N|N|100|N|N
 LATA|Galata Acquisition Corp. II - Class A Ordinary Shares|G|N|N|100|N|N
@@ -4348,6 +4349,7 @@ RVNL|GraniteShares 2x Long RIVN Daily ETF|G|N|N|100|Y|N
 RVSB|Riverview Bancorp Inc - Common Stock|Q|N|N|100|N|N
 RVSN|Rail Vision Ltd. - Ordinary Shares|S|N|N|100|N|N
 RVSNW|Rail Vision Ltd. - Warrant|S|N|N|100|N|N
+RW|Rainwater Equity ETF|G|N|N|100|Y|N
 RWAY|Runway Growth Finance Corp. - Common Stock|Q|N|N|100|N|N
 RWAYI|Runway Growth Finance Corp. - 7.25% Notes due 2031|Q|N|N|100|N|N
 RWAYL|Runway Growth Finance Corp. - 7.50% Notes due 2027|Q|N|N|100|N|N
@@ -4962,7 +4964,6 @@ TRGS|TRG Latin America Acquisitions Corp. - Class A Ordinary Shares|G|N|N|100|N|
 TRGSR|TRG Latin America Acquisitions Corp. - Rights|G|N|N|100|N|N
 TRGSU|TRG Latin America Acquisitions Corp. - Units|G|N|N|100|N|N
 TRI|Thomson Reuters Corp - Common Shares|Q|N|N|100|N|N
-TRIB|Trinity Biotech plc - American Depositary Shares|Q|N|D|100|N|N
 TRIP|TripAdvisor, Inc. - Common Stock|Q|N|N|100|N|N
 TRLN|Treeline Biosciences, Inc.  - Common Stock|Q|N|N|100|N|N
 TRMB|Trimble Inc. - Common Stock|Q|N|N|100|N|N
@@ -5589,4 +5590,4 @@ ZYBT|Zhengye Biotechnology Holding Limited - Class A Ordinary Shares|S|N|N|100|N
 ZYME|Zymeworks Inc. - Common Stock|Q|N|N|100|N|N
 ZYMX|JBDI Holdings Limited - Class A Ordinary Shares|S|N|N|100|N|N
 ZYN|PTL LTD - Class A Ordinary Shares|S|N|N|100|N|N
-File Creation Time: 1217202618:01|||||||
+File Creation Time: 1218202618:01|||||||
