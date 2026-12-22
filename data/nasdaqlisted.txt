@@ -323,12 +323,14 @@ AMZZ|GraniteShares 2x Long AMZN Daily ETF|G|N|N|100|Y|N
 ANAB|AnaptysBio, Inc. - Common Stock|Q|N|N|100|N|N
 ANDE|The Andersons, Inc. - Common Stock|Q|N|N|100|N|N
 ANEL|Defiance Daily Target 2x Long ANET ETF|G|N|N|100|Y|N
+ANGG|SEI Ang Research Enhanced U.S. Large Cap Growth ETF|G|N|N|100|Y|N
 ANGH|Anghami Inc. - Ordinary Shares|S|N|N|100|N|N
 ANGHW|Anghami Inc. - Warrants|S|N|N|100|N|N
 ANGI|Angi Inc. - Class A Common Stock|Q|N|N|100|N|N
 ANGL|VanEck Fallen Angel High Yield Bond ETF|G|N|N|100|Y|N
 ANGO|AngioDynamics, Inc. - Common Stock|Q|N|N|100|N|N
 ANGU|SEI Ang Research Enhanced U.S. Large Cap ETF|G|N|N|100|Y|N
+ANGV|SEI Ang Research Enhanced U.S. Large Cap Value ETF|G|N|N|100|Y|N
 ANIK|Anika Therapeutics Inc. - Common Stock|Q|N|N|100|N|N
 ANIP|ANI Pharmaceuticals, Inc. - Common Stock|G|N|N|100|N|N
 ANIX|Anixa Biosciences, Inc. - Common Stock|S|N|N|100|N|N
@@ -755,7 +757,7 @@ BOEG|Leverage Shares 2X Long BA Daily ETF|G|N|N|100|Y|N
 BOEU|Direxion Daily BA Bull 2X ETF|G|N|N|100|Y|N
 BOF|BranchOut Food Inc. - Common Stock|S|N|N|100|N|N
 BOKF|BOK Financial Corporation - Common Stock|Q|N|N|100|N|N
-BOLD|Boundless Bio, Inc. - Common Stock|Q|N|N|100|N|N
+BOLD|Serapha Bio, Inc. - Common Stock|Q|N|N|100|N|N
 BOLT|Bolt Biotherapeutics, Inc. - Common Stock|S|N|N|100|N|N
 BON|Bon Natural Life Limited - Class A Ordinary Shares|S|N|N|100|N|N
 BOOM|DMC Global Inc. - Common Stock|Q|N|N|100|N|N
@@ -1083,7 +1085,7 @@ CHR|Cheer Holding, Inc.  - Class A Ordinary Share|S|N|N|100|N|N
 CHRD|Chord Energy Corporation - Common Stock|Q|N|N|100|N|N
 CHRI|Global X S&P 500 Christian Values ETF|G|N|N|100|Y|N
 CHRN|ChronoScale Holdings Corporation - Common Stock|S|N|N|100|N|N
-CHRS|Coherus Oncology, Inc. - Common Stock|G|N|N|100|N|N
+CHRS|Coherus Oncology, Inc. - Common Stock|G|N|D|100|N|N
 CHRW|C.H. Robinson Worldwide, Inc. - Common Stock|Q|N|N|100|N|N
 CHSCL|CHS Inc - Class B Cumulative Redeemable Preferred Stock, Series 4|Q|N|N|100|N|N
 CHSCM|CHS Inc - Class B Reset Rate Cumulative Redeemable Preferred Stock, Series 3|Q|N|N|100|N|N
@@ -1368,7 +1370,7 @@ DAX|Global X DAX Germany ETF|G|N|N|100|Y|N
 DBCA|D. Boral Acquisition I Corp. - Class A Ordinary Shares|G|N|N|100|N|N
 DBCAU|D. Boral Acquisition I Corp. - Unit|G|N|N|100|N|N
 DBCAW|D. Boral Acquisition I Corp. - Warrants|G|N|N|100|N|N
-DBGI|Digital Brands Group, Inc. - Common Stock|S|N|N|100|N|N
+DBGI|Digital Brands Group, Inc. - Common Stock|S|N|D|100|N|N
 DBVT|DBV Technologies S.A. - American Depositary Shares|S|N|N|100|N|N
 DBX|Dropbox, Inc. - Class A Common Stock|Q|N|N|100|N|N
 DCBO|Docebo Inc. - Common Shares|Q|N|N|100|N|N
@@ -2114,7 +2116,6 @@ GKAT|Scharf Global Opportunity ETF|G|N|N|100|Y|N
 GLAD|Gladstone Capital Corporation - Closed End Fund|Q|N|N|100|N|N
 GLBE|Global-E Online Ltd. - ordinary shares|Q|N|N|100|N|N
 GLBS|Globus Maritime Limited - Common Stock|S|N|N|100|N|N
-GLCR|GlacierShares Nasdaq Iceland ETF|G|N|N|100|Y|N
 GLDB|IDX Alternative FIAT ETF|G|N|N|100|Y|N
 GLDI|ETRACS Gold Shares Covered Call ETNs due February 2, 2033|G|N|N|100|Y|N
 GLE|Global Engine Group Holding Limited - Class A Ordinary Shares|S|N|N|100|N|N
@@ -2145,7 +2146,7 @@ GNPX|Genprex, Inc. - Common Stock|S|N|N|100|N|N
 GNSS|Genasys Inc. - Common Stock|S|N|N|100|N|N
 GNTX|Gentex Corporation - Common Stock|Q|N|N|100|N|N
 GO|Grocery Outlet Holding Corp. - Common Stock|Q|N|N|100|N|N
-GOAI|Eva Live Inc. - Common Stock|S|N|N|100|N|N
+GOAI|Eva Live Inc. - Common Stock|S|N|D|100|N|N
 GOGO|Gogo Inc. - Common Stock|Q|N|N|100|N|N
 GOLI|Defiance Gold Enhanced Options Income ETF|G|N|N|100|Y|N
 GOOD|Gladstone Commercial Corporation - Real Estate Investment Trust|Q|N|N|100|N|N
@@ -2413,7 +2414,7 @@ HWKN|Hawkins, Inc. - Common Stock|Q|N|N|100|N|N
 HWMV|Hotchkis & Wiley Mid-Cap Value Fund|G|N|N|100|Y|N
 HWO|Hotchkis & Wiley Opportunities Fund|G|N|N|100|Y|N
 HWSM|Hotchkis & Wiley SMID Cap Diversified Value Fund|G|N|N|100|Y|N
-HXHX|Haoxin Holdings Limited - Class A Ordinary Shares|S|N|D|100|N|N
+HXHX|Haoxin Holdings Limited - Class A Ordinary Shares|S|N|N|100|N|N
 HYBI|NEOS Enhanced Income Credit Select ETF|G|N|N|100|Y|N
 HYDR|Global X Hydrogen ETF|G|N|N|100|Y|N
 HYFM|Hydrofarm Holdings Group, Inc. - Common Stock|S|N|D|100|N|N
@@ -2852,7 +2853,6 @@ LATA|Galata Acquisition Corp. II - Class A Ordinary Shares|G|N|N|100|N|N
 LATAU|Galata Acquisition Corp. II - Units|G|N|N|100|N|N
 LATAW|Galata Acquisition Corp. II - Warrant|G|N|N|100|N|N
 LAUR|Laureate Education, Inc. - Common Stock|Q|N|N|100|N|N
-LAWR|Robot Consulting Co., Ltd. - ADS|S|N|D|100|N|N
 LBGJ|Li Bang International Corporation Inc. - Class A Ordinary Shares|S|N|N|100|N|N
 LBRX|LB Pharmaceuticals Inc - Common Stock|G|N|N|100|N|N
 LBTYA|Liberty Global Ltd. - Class A Common Shares|Q|N|N|100|N|N
@@ -2984,7 +2984,6 @@ LPTH|LightPath Technologies, Inc. - Class A Common Stock|S|N|N|100|N|N
 LQDA|Liquidia Corporation - Common Stock|S|N|N|100|N|N
 LQDT|Liquidity Services, Inc. - Common Stock|Q|N|N|100|N|N
 LRCX|Lam Research Corporation - Common Stock|Q|N|N|40|N|N
-LRE|Lead Real Estate Co., Ltd - American Depositary Shares|S|N|N|100|N|N
 LRGE|ClearBridge Large Cap Growth Select ETF|G|N|N|100|Y|N
 LRMR|Larimar Therapeutics, Inc. - Common Stock|G|N|N|100|N|N
 LRND|NYLIM U.S. Large Cap R&D Leaders ETF|G|N|N|100|Y|N
@@ -3167,7 +3166,6 @@ MKLYR|McKinley Acquisition Corporation - Rights|G|N|N|100|N|N
 MKLYU|McKinley Acquisition Corporation - Units|G|N|N|100|N|N
 MKSI|MKS Inc. - Common Stock|Q|N|N|40|N|N
 MKTW|MarketWise, Inc. - Class A Common Stock|G|N|N|100|N|N
-MKTX|MarketAxess Holdings, Inc. - Common Stock|Q|N|N|100|N|N
 MKZR|MacKenzie Realty Capital, Inc. - Common Stock|S|N|N|100|N|N
 MLAA|Mountain Lake Acquisition Corp. II - Class A Ordinary Shares|G|N|N|100|N|N
 MLAAU|Mountain Lake Acquisition Corp. II - Units|G|N|N|100|N|N
@@ -3321,7 +3319,7 @@ MYML|State Street My2032 Municipal Bond ETF|G|N|N|100|Y|N
 MYPS|PLAYSTUDIOS, Inc.  - Class A Common Stock|S|N|N|100|N|N
 MYRG|MYR Group, Inc. - Common Stock|Q|N|N|40|N|N
 MYSE|Myseum.AI, Inc. - Common Stock|S|N|N|100|N|N
-MYSZ|My Size, Inc. - Common Stock|S|N|N|100|N|N
+MYSZ|My Size, Inc. - Common Stock|S|N|D|100|N|N
 MYX|Maywood Acquisition Corp. 2 - Class A Ordinary Share|G|N|N|100|N|N
 MYXXR|Maywood Acquisition Corp. 2 - Rights|G|N|N|100|N|N
 MYXXU|Maywood Acquisition Corp. 2 - Units|G|N|N|100|N|N
@@ -3430,8 +3428,8 @@ NIOBW|NioCorp Developments Ltd. - Warrant|S|N|N|100|N|N
 NIOG|Leverage Shares 2X Long NIO Daily ETF|G|N|N|100|Y|N
 NIPG|NIP Group Inc. - American Depositary Shares|G|N|N|100|N|N
 NIU|Niu Technologies - American Depositary Shares|G|N|N|100|N|N
-NIVF|NewGenIvf Group Limited - Class A Ordinary Shares|S|N|N|100|N|N
-NIVFW|NewGenIvf Group Limited - Warrants|S|N|N|100|N|N
+NIVF|NewGen Global Limited - Class A Ordinary Shares|S|N|N|100|N|N
+NIVFW|NewGen Global Limited - Warrants|S|N|N|100|N|N
 NIXT|Research Affiliates Deletions ETF|G|N|N|100|Y|N
 NIXX|Nixxy, Inc. - Common Stock|S|N|N|100|N|N
 NKLR|Terra Innovatum Global N.V. - Ordinary shares|G|N|N|100|N|N
@@ -4458,7 +4456,6 @@ SENEA|Seneca Foods Corp. - Class A Common Stock|Q|N|N|100|N|N
 SENEB|Seneca Foods Corp. - Class B Common Stock|Q|N|N|100|N|N
 SENS|Senseonics Holdings, Inc. - Common Stock|Q|N|N|100|N|N
 SEPN|Septerna, Inc. - Common Stock|G|N|N|100|N|N
-SEPQ|STF Tactical Growth & Income ETF|G|N|N|100|Y|N
 SERA|Sera Prognostics, Inc. - Class A Common Stock|G|N|N|100|N|N
 SERV|Serve Robotics Inc. - Common Stock|S|N|N|100|N|N
 SETM|Sprott Critical Materials ETF|G|N|N|100|Y|N
@@ -5030,7 +5027,6 @@ TTGT|TechTarget, Inc. - Common Stock|Q|N|N|100|N|N
 TTMI|TTM Technologies, Inc. - Common Stock|Q|N|N|100|N|N
 TTRX|Turn Therapeutics Inc. - Common Stock|G|N|N|100|N|N
 TTWO|Take-Two Interactive Software, Inc. - Common Stock|Q|N|N|100|N|N
-TUG|STF Tactical Growth ETF|G|N|N|100|Y|N
 TULP|Bloomia Holdings, Inc. - Common Stock|S|N|N|100|N|N
 TUR|iShares MSCI Turkey ETF|G|N|N|100|Y|N
 TURB|Turbo Energy, S.A. - American Depositary Shares|S|N|D|100|N|N
@@ -5590,4 +5586,4 @@ ZYBT|Zhengye Biotechnology Holding Limited - Class A Ordinary Shares|S|N|N|100|N
 ZYME|Zymeworks Inc. - Common Stock|Q|N|N|100|N|N
 ZYMX|JBDI Holdings Limited - Class A Ordinary Shares|S|N|N|100|N|N
 ZYN|PTL LTD - Class A Ordinary Shares|S|N|N|100|N|N
-File Creation Time: 1218202618:01|||||||
+File Creation Time: 1221202618:01|||||||

@@ -1216,9 +1216,6 @@ CHE|Chemed Corp|N|CHE|N|40|N|CHE
 CHGG|Chegg, Inc. Common Stock|N|CHGG|N|100|N|CHGG
 CHH|Choice Hotels International, Inc. Common Stock|N|CHH|N|100|N|CHH
 CHIQ|Global X MSCI China Consumer Discretionary ETF|P|CHIQ|Y|100|N|CHIQ
-CHMI|Cherry Hill Mortgage Investment Corporation Common Stock|N|CHMI|N|100|N|CHMI
-CHMI$A|Cherry Hill Mortgage Investment Corporation 8.20% Series A Cumulative Redeemable Preferred Stock|N|CHMIpA|N|100|N|CHMI-A
-CHMI$B|Cherry Hill Mortgage Investment Corporation 8.250% Series B Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock|N|CHMIpB|N|100|N|CHMI-B
 CHNL|Chainlink ETF|Z|CHNL|Y|100|N|CHNL
 CHNU|2x Chainlink ETF|Z|CHNU|Y|100|N|CHNU
 CHOW|ChowChow Cloud International Holdings Limited Ordinary Shares|A|CHOW|N|100|N|CHOW
@@ -1781,7 +1778,7 @@ DIVO|Amplify CWP Enhanced Dividend Income ETF|P|DIVO|Y|100|N|DIVO
 DIVP|Cullen Enhanced Equity Income ETF|P|DIVP|Y|100|N|DIVP
 DIVS|Guinness Atkinson Dividend Builder ETF|P|DIVS|Y|100|N|DIVS
 DIVY|Sound Equity Dividend Income ETF|N|DIVY|Y|100|N|DIVY
-DIVZ|Polen Dividend Income ETF|P|DIVZ|Y|100|N|DIVZ
+DIVZ|Pathfinder Quality Dividend ETF|P|DIVZ|Y|100|N|DIVZ
 DJAN|FT Vest U.S. Equity Deep Buffer ETF - January|Z|DJAN|Y|100|N|DJAN
 DJD|Invesco Dow Jones Industrial Average Dividend ETF|P|DJD|Y|100|N|DJD
 DJIA|Global X Dow 30 Covered Call ETF|P|DJIA|Y|100|N|DJIA
@@ -1844,6 +1841,7 @@ DPG|Duff & Phelps Utility and Infrastructure Fund Inc.|N|DPG|N|100|N|DPG
 DPRE|Virtus Duff & Phelps Real Estate Income ETF|P|DPRE|Y|100|N|DPRE
 DPST|Direxion Daily Regional Banks Bull 3X ETF|P|DPST|Y|100|N|DPST
 DQ|DAQO New Energy Corp. American Depositary Shares, each representing five ordinary shares|N|DQ|N|100|N|DQ
+DQDE|FT Vest Nasdaq-100 Dual Directional Buffer ETF - December|Z|DQDE|Y|100|N|DQDE
 DQJN|FT Vest Nasdaq-100 Dual Directional Buffer ETF - June|Z|DQJN|Y|100|N|DQJN
 DQSE|FT Vest Nasdaq-100 Dual Directional Buffer ETF - September|Z|DQSE|Y|100|N|DQSE
 DRAI|Draco Evolution AI ETF|P|DRAI|Y|100|N|DRAI
@@ -3387,7 +3385,7 @@ IDU|iShares U.S. Utilities ETF|P|IDU|Y|100|N|IDU
 IDUB|Aptus International Enhanced Yield ETF|Z|IDUB|Y|100|N|IDUB
 IDV|iShares International Select Dividend ETF|Z|IDV|Y|100|N|IDV
 IDVO|Amplify CWP International Enhanced Dividend Income ETF|P|IDVO|Y|100|N|IDVO
-IDVZ|Polen International Dividend Income Fund|Z|IDVZ|Y|100|N|IDVZ
+IDVZ|Pathfinder International Quality Dividend ETF|Z|IDVZ|Y|100|N|IDVZ
 IDX|VanEck Indonesia Index ETF|P|IDX|Y|100|N|IDX
 IDYN|iShares International Equity Factor Rotation Active ETF|P|IDYN|Y|100|N|IDYN
 IE|Ivanhoe Electric Inc. Common Stock|A|IE|N|100|N|IE
@@ -4373,6 +4371,8 @@ MITT|TPG Mortgage Investment Trust, Inc. Common Stock|N|MITT|N|100|N|MITT
 MITT$A|TPG Mortgage Investment Trust, Inc. 8.25% Series A Cumulative Redeemable Preferred Stock|N|MITTpA|N|100|N|MITT-A
 MITT$B|TPG Mortgage Investment Trust, Inc. 8.00% Series B Cumulative Redeemable Preferred Stock|N|MITTpB|N|100|N|MITT-B
 MITT$C|TPG Mortgage Investment Trust, Inc. 8.00% Series C Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock, $0.01 par value per share|N|MITTpC|N|100|N|MITT-C
+MITT$D|TPG Mortgage Investment Trust, Inc. 8.20% Series D Cumulative Redeemable Preferred Stock|N|MITTpD|N|100|N|MITT-D
+MITT$E|TPG Mortgage Investment Trust, Inc. 8.250% Series E Floating Rate Cumulative Redeemable Preferred Stock|N|MITTpE|N|100|N|MITT-E
 MIVL|MFS Active International Value ETF|P|MIVL|Y|100|N|MIVL
 MIY|Blackrock MuniYield Michigan Quality Fund, Inc. Common Stock|N|MIY|N|100|N|MIY
 MJ|Amplify Alternative Harvest ETF|P|MJ|Y|100|N|MJ
@@ -4822,6 +4822,7 @@ NTSE|WisdomTree Emerging Markets Efficient Core Fund|P|NTSE|Y|100|N|NTSE
 NTSI|WisdomTree International Efficient Core Fund|P|NTSI|Y|100|N|NTSI
 NTST|NetSTREIT Corp. Common Stock|N|NTST|N|100|N|NTST
 NTSX|WisdomTree U.S. Efficient Core Fund|P|NTSX|Y|100|N|NTSX
+NTZ|Natuzzi S.p.A. American Depositary Shares (each representing five Ordinary Shares)|N|NTZ|N|100|N|NTZ
 NU|Nu Holdings Ltd. Class A Ordinary Shares|N|NU|N|100|N|NU
 NUAG|Nuveen Enhanced Yield U.S. Aggregate Bond ETF|P|NUAG|Y|100|N|NUAG
 NUBD|Nuveen ESG U.S. Aggregate Bond ETF|P|NUBD|Y|100|N|NUBD
@@ -6045,6 +6046,7 @@ SEPC|Corgi U.S. Equities 10% Structured Buffer ETF - September Series|Z|SEPC|Y|1
 SEPI|Shelton Equity Premium Income ETF|P|SEPI|Y|100|N|SEPI
 SEPM|FT Vest U.S. Equity Max Buffer ETF - September|Z|SEPM|Y|100|N|SEPM
 SEPP|PGIM S&P 500 Buffer 12 ETF - September|Z|SEPP|Y|100|N|SEPP
+SEPQ|Shelton Tactical Growth & Income ETF|P|SEPQ|Y|100|N|SEPQ
 SEPT|AllianzIM U.S. Large Cap Buffer10 Sep ETF|Z|SEPT|Y|100|N|SEPT
 SEPU|AllianzIM U.S. Equity Buffer15 Uncapped Sep ETF|Z|SEPU|Y|100|N|SEPU
 SEPW|AllianzIM U.S. Large Cap Buffer20 Sep ETF|Z|SEPW|Y|100|N|SEPW
@@ -6398,7 +6400,7 @@ SRL|Scully Royalty Ltd.|N|SRL|N|100|N|SRL
 SRLN|State Street Blackstone Senior Loan ETF|P|SRLN|Y|100|N|SRLN
 SRS|ProShares UltraShort Real Estate|P|SRS|Y|100|N|SRS
 SRTY|ProShares UltraPro Short Russell2000|P|SRTY|Y|100|N|SRTY
-SRV|NXG Cushing Midstream Energy Fund Common Shares of Beneficial Interest|N|SRV|N|100|N|SRV
+SRV|NXG Cushing Energy Infrastructure Fund Common Shares of Beneficial Interest|N|SRV|N|100|N|SRV
 SRVR|Pacer Data & Infrastructure Real Estate ETF|P|SRVR|Y|100|N|SRVR
 SRXH|SRX Global Inc. Common Stock|A|SRXH|N|100|N|SRXH
 SSB|SouthState Bank Corporation Common Stock|N|SSB|N|100|N|SSB
@@ -7720,4 +7722,4 @@ ZZZTA|TXSE Test Stk 1 Common Stock|F|ZZZTA|N|10|Y|ZZZTA
 ZZZTE|TXSE Test Stk 2 ETF|F|ZZZTE|Y|100|Y|ZZZTE
 ZZZTT|ETF|F|ZZZTT|Y|100|Y|ZZZTT
 ZZZTX|TXSE Test Stk 5 Common Stock|F|ZZZTX|N|40|Y|ZZZTX
-File Creation Time: 1218202618:01||||||
+File Creation Time: 1221202618:01||||||
