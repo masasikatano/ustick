@@ -1269,7 +1269,6 @@ CLDT|Chatham Lodging Trust (REIT) Common Shares of Beneficial Interest|N|CLDT|N|
 CLDT$A|Chatham Lodging Trust (REIT) 6.625% Series A Cumulative Redeemable Preferred Shares of Beneficial Interest|N|CLDTpA|N|100|N|CLDT-A
 CLF|Cleveland-Cliffs Inc. Common Stock|N|CLF|N|100|N|CLF
 CLH|Clean Harbors, Inc. Common Stock|N|CLH|N|40|N|CLH
-CLIM|Climate Global - Climate Resilient REIT Index ETF|P|CLIM|Y|100|N|CLIM
 CLIP|Global X 1-3 Month T-Bill ETF|P|CLIP|Y|100|N|CLIP
 CLM|Cornerstone Strategic Investment Fund, Inc. Common Shares|A|CLM|N|100|N|CLM
 CLNK|Common Shares of Beneficial Interest of Bitwise Chainlink ETF|P|CLNK|Y|100|N|CLNK
@@ -1956,7 +1955,6 @@ EC|Ecopetrol S.A. American Depositary Shares|N|EC|N|100|N|EC
 ECAT|BlackRock ESG Capital Allocation Term Trust Common Shares of Beneficial Interest|N|ECAT|N|100|N|ECAT
 ECC|Eagle Point Credit Company Common Share of Beneficial Interest|N|ECC|N|100|N|ECC
 ECC$D|Eagle Point Credit Company 6.75% Series D Preferred Stock|N|ECCpD|N|100|N|ECC-D
-ECCC|Eagle Point Credit Company 6.50% Series C Term Preferred Stock due 2031|N|ECCC|N|100|N|ECCC
 ECCU|Eagle Point Credit Company 7.75% Notes due 2030|N|ECCU|N|100|N|ECCU
 ECCV|Eagle Point Credit Company 5.375% Notes due 2029|N|ECCV|N|100|N|ECCV
 ECF|Ellsworth Growth and Income Fund Ltd.|A|ECF|N|100|N|ECF
@@ -5326,6 +5324,7 @@ PNW|Pinnacle West Capital Corporation Common Stock|N|PNW|N|100|N|PNW
 POAS|Phaos Technology Holdings (Cayman) Limited Class A Ordinary Shares|A|POAS|N|100|N|POAS
 POCT|Innovator U.S. Equity Power Buffer ETF - October|Z|POCT|Y|100|N|POCT
 POEL|Defiance Daily Target 2X Long POET ETF|Z|POEL|Y|100|N|POEL
+POLS|Quantify Quiver Political Capital ETF|P|POLS|Y|100|N|POLS
 POMG|PRIMECAP Odyssey Discovery ETF|P|POMG|Y|100|N|POMG
 POR|Portland General Electric Co Common Stock|N|POR|N|100|N|POR
 PORT|Southport Acquisition Corp. II Class A Ordinary Shares|N|PORT|N|100|N|PORT
@@ -6368,12 +6367,14 @@ SPXV|ProShares S&P 500 Ex-Health Care ETF|P|SPXV|Y|100|N|SPXV
 SPXX|Nuveen S&P 500 Dynamic Overwrite Fund|N|SPXX|N|100|N|SPXX
 SPY|State Street SPDR S&P 500 ETF Trust|P|SPY|Y|40|N|SPY
 SPYA|Twin Oak Endure ETF|Z|SPYA|Y|100|N|SPYA
+SPYB|State Street S&P 500 Laddered 10% Buffer ETF|P|SPYB|Y|100|N|SPYB
 SPYC|Simplify US Equity PLUS Convexity ETF|P|SPYC|Y|100|N|SPYC
 SPYD|State Street SPDR Portfolio S&P 500 High Dividend ETF|P|SPYD|Y|100|N|SPYD
 SPYG|State Street SPDR Portfolio S&P 500 Growth ETF|P|SPYG|Y|100|N|SPYG
 SPYH|NEOS S&P 500 Hedged Equity Income ETF|Z|SPYH|Y|100|N|SPYH
 SPYI|NEOS S&P 500 High Income ETF|Z|SPYI|Y|100|N|SPYI
 SPYM|State Street SPDR Portfolio S&P 500 ETF|P|SPYM|Y|100|N|SPYM
+SPYP|State Street US Equity Premium Yield ETF|P|SPYP|Y|100|N|SPYP
 SPYT|Defiance S&P 500 Target Income ETF|P|SPYT|Y|100|N|SPYT
 SPYU|MAX S&P 500 4X Leveraged ETNs due October 30, 2043|P|SPYU|Y|100|N|SPYU
 SPYV|State Street SPDR Portfolio S&P 500 Value ETF|P|SPYV|Y|100|N|SPYV
@@ -6709,10 +6710,12 @@ TMFS|Motley Fool Small-Cap Growth ETF|Z|TMFS|Y|100|N|TMFS
 TMFX|Motley Fool Next Index ETF|Z|TMFX|Y|100|N|TMFX
 TMGN|TappAlpha Cboe Magnificent 10 Growth & Daily Income ETF|Z|TMGN|Y|100|N|TMGN
 TMH|Toyota Motor Corporation ADRhedged|P|TMH|Y|100|N|TMH
+TMKR|TIME Korea Active ETF|P|TMKR|Y|100|N|TMKR
 TMLP|Tortoise MLP ETF|P|TMLP|Y|100|N|TMLP
 TMO|Thermo Fisher Scientific Inc Common Stock|N|TMO|N|40|N|TMO
 TMP|Tompkins Financial Corporation Common Stock|A|TMP|N|100|N|TMP
 TMQ|Trilogy Metals Inc. Common Stock|A|TMQ|N|100|N|TMQ
+TMQQ|TIME Nasdaq Active ETF|P|TMQQ|Y|100|N|TMQQ
 TMSD|Thornburg Short Municipal Income ETF|P|TMSD|Y|100|N|TMSD
 TMSL|T. Rowe Price Small-Mid Cap ETF|P|TMSL|Y|100|N|TMSL
 TMUN|Thornburg Municipal Income ETF|P|TMUN|Y|100|N|TMUN
@@ -7722,4 +7725,4 @@ ZZZTA|TXSE Test Stk 1 Common Stock|F|ZZZTA|N|10|Y|ZZZTA
 ZZZTE|TXSE Test Stk 2 ETF|F|ZZZTE|Y|100|Y|ZZZTE
 ZZZTT|ETF|F|ZZZTT|Y|100|Y|ZZZTT
 ZZZTX|TXSE Test Stk 5 Common Stock|F|ZZZTX|N|40|Y|ZZZTX
-File Creation Time: 1222202618:01||||||
+File Creation Time: 1223202618:01||||||

@@ -376,7 +376,7 @@ APPF|AppFolio, Inc. - Class A Common Stock|G|N|N|100|N|N
 APPN|Appian Corporation - Class A Common Stock|G|N|N|100|N|N
 APPS|Digital Turbine, Inc. - Common Stock|S|N|N|100|N|N
 APPX|Tradr 2X Long APP Daily ETF|G|N|N|100|Y|N
-APRE|Aprea Therapeutics, Inc. - Common Stock|S|N|D|100|N|N
+APRE|Aprea Therapeutics, Inc. - Common Stock|S|N|N|100|N|N
 APUR|Aperture AC - Class A Ordinary Shares|S|N|N|100|N|N
 APURR|Aperture AC - Rights|S|N|N|100|N|N
 APVO|Aptevo Therapeutics Inc. - Common Stock|S|N|N|100|N|N
@@ -923,7 +923,7 @@ CALI|iShares Short-Term California Muni Active ETF|G|N|N|100|Y|N
 CALM|Cal-Maine Foods, Inc. - Common Stock|Q|N|N|100|N|N
 CAMP|CAMP4 Therapeutics Corporation - Common Stock|G|N|N|100|N|N
 CAMT|Camtek Ltd. - Ordinary Shares|G|N|N|100|N|N
-CAN|Canaan Inc. - American Depositary Shares|S|N|D|100|N|N
+CAN|Canaan Inc. - American Depositary Shares|S|N|N|100|N|N
 CANC|Tema Oncology ETF|G|N|N|100|Y|N
 CANQ|Calamos Nasdaq Equity & Income ETF|G|N|N|100|Y|N
 CAPN|Cayson Acquisition Corp - Ordinary Shares|S|N|N|100|N|N
@@ -1280,7 +1280,6 @@ CSHRW|CoinShares PLC - Warrants|S|N|N|100|N|N
 CSIQ|Canadian Solar Inc. - Common Shares|Q|N|N|100|N|N
 CSPI|CSP Inc. - Common Stock|G|N|N|100|N|N
 CSQ|Calamos Strategic Total Return Fund - Closed End Fund|Q|N|N|100|N|N
-CSTE|Caesarstone Ltd. - Ordinary Shares|Q|N|N|100|N|N
 CSTL|Castle Biosciences, Inc. - Common stock|G|N|N|100|N|N
 CSWC|Capital Southwest Corporation - Common Stock|Q|N|N|100|N|N
 CSX|CSX Corporation - Common Stock|Q|N|N|100|N|N
@@ -2173,7 +2172,7 @@ GPIQ|Goldman Sachs Nasdaq-100 Premium Income ETF|G|N|N|100|Y|N
 GPIX|Goldman Sachs S&P 500 Premium Income ETF|G|N|N|100|Y|N
 GPRE|Green Plains, Inc. - Common Stock|Q|N|N|100|N|N
 GPRF|Goldman Sachs Access U.S. Preferred Stock and Hybrid Securities ETF|G|N|N|100|Y|N
-GPRO|GoPro, Inc. - Class A Common Stock|Q|N|N|100|N|N
+GPRO|GoPro, Inc. - Class A Common Stock|Q|N|D|100|N|N
 GPT|Intelligent Alpha Atlas ETF|G|N|N|100|Y|N
 GQQQ|Astoria US Quality Growth Kings ETF|G|N|N|100|Y|N
 GRAB|Grab Holdings Limited - Class A Ordinary Shares|Q|N|N|100|N|N
@@ -3012,7 +3011,7 @@ LUNR|Intuitive Machines, Inc. - Class A Common Stock|G|N|N|100|N|N
 LVDS|JPMorgan Fundamental Data Science Large Value ETF|G|N|N|100|Y|N
 LVHD|Franklin U.S. Low Volatility High Dividend Index ETF|G|N|N|100|Y|N
 LVIG|Longview Advantage Fixed Income ETF|G|N|N|100|Y|N
-LVLU|Lulu's Fashion Lounge Holdings, Inc. - Common Stock|S|N|N|100|N|N
+LVLU|Lulu's Fashion Lounge Holdings, Inc. - Common Stock|S|N|D|100|N|N
 LVO|LiveOne, Inc. - Common Stock|S|N|N|100|N|N
 LWAC|LightWave Acquisition Corp. - Class A Ordinary Shares|G|N|N|100|N|N
 LWACU|LightWave Acquisition Corp. - Units|G|N|N|100|N|N
@@ -3864,7 +3863,7 @@ PHAR|Pharming Group N.V. - ADS, each representing 10 ordinary shares|G|N|N|100|N
 PHAT|Phathom Pharmaceuticals, Inc. - Common Stock|Q|N|N|100|N|N
 PHIO|Phio Pharmaceuticals Corp. - Common Stock|S|N|D|100|N|N
 PHO|Invesco Water Resources ETF|G|N|N|100|Y|N
-PHOE|Phoenix Asia Holdings Limited - Ordinary Shares|S|N|N|100|N|N
+PHOE|Phoenix Asia Holdings Limited - Class A Ordinary Shares|S|N|N|100|N|N
 PHOS|First Phosphate Corp. - American Depositary Shares|G|N|N|100|N|N
 PHUN|Phunware, Inc. - Common Stock|S|N|N|100|N|N
 PHVS|Pharvaris N.V. - Ordinary Shares|Q|N|N|100|N|N
@@ -3935,7 +3934,7 @@ POLA|Polar Power, Inc. - Common Stock|S|N|D|100|N|N
 POLE|Andretti Acquisition Corp. II - Class A Ordinary Shares|G|N|N|100|N|N
 POLEU|Andretti Acquisition Corp. II - Unit|G|N|N|100|N|N
 POLEW|Andretti Acquisition Corp. II - Warrant|G|N|N|100|N|N
-POM|POMDOCTOR LIMITED - Class A Ordinary Shares|G|N|D|100|N|N
+POM|POMDOCTOR LIMITED - Class A Ordinary Shares|G|N|N|100|N|N
 PONO|Pono Capital Four, Inc. - Class A Ordinary Shares|G|N|N|100|N|N
 PONOR|Pono Capital Four, Inc. - Rights|G|N|N|100|N|N
 PONOU|Pono Capital Four, Inc. - Units|G|N|N|100|N|N
@@ -4084,6 +4083,8 @@ QMID|WisdomTree U.S. MidCap Quality Growth Fund|G|N|N|100|Y|N
 QMLS|QumulusAI, Inc. - Common Stock|G|N|N|100|N|N
 QMOM|Alpha Architect U.S. Quantitative Momentum ETF|G|N|N|100|Y|N
 QNBC|QNB Corp. - Common Stock|S|N|N|100|N|N
+QNDB|State Street Nasdaq 100 Laddered 10% Buffer ETF|G|N|N|100|Y|N
+QNDP|State Street Nasdaq Equity Premium Yield ETF|G|N|N|100|Y|N
 QNDX|State Street SPDR Portfolio Nasdaq 100 ETF|G|N|N|100|Y|N
 QNME|Quanome Technologies, Inc. - Common Stock|S|N|D|100|N|N
 QNRX|Quoin Pharmaceuticals, Ltd. - American Depositary Shares|S|N|N|100|N|N
@@ -4510,7 +4511,7 @@ SIGA|SIGA Technologies Inc. - Common Stock|G|N|N|100|N|N
 SIGI|Selective Insurance Group, Inc. - Common Stock|Q|N|N|100|N|N
 SIGIP|Selective Insurance Group, Inc. - Depositary Shares, each representing a 1/1,000th interest in a share of 4.60% Non-Cumulative Preferred Stock, Series B|Q|N|N|100|N|N
 SILC|Silicom Ltd - Ordinary Shares|Q|N|N|100|N|N
-SILO|Silo Pharma, Inc. - Common Stock|S|N|N|100|N|N
+SILO|Silo Innovations, Inc. - Common Stock|S|N|N|100|N|N
 SIMA|SIM Acquisition Corp. I - Class A Ordinary Shares|S|N|N|100|N|N
 SIMAU|SIM Acquisition Corp. I - Unit|S|N|N|100|N|N
 SIMAW|SIM Acquisition Corp. I - Warrant|S|N|N|100|N|N
@@ -5585,4 +5586,4 @@ ZYBT|Zhengye Biotechnology Holding Limited - Class A Ordinary Shares|S|N|N|100|N
 ZYME|Zymeworks Inc. - Common Stock|Q|N|N|100|N|N
 ZYMX|JBDI Holdings Limited - Class A Ordinary Shares|S|N|N|100|N|N
 ZYN|PTL LTD - Class A Ordinary Shares|S|N|N|100|N|N
-File Creation Time: 1222202618:01|||||||
+File Creation Time: 1223202618:01|||||||
