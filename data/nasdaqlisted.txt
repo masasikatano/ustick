@@ -585,9 +585,6 @@ BBUL|GraniteShares 2x Long BB Daily ETF|G|N|N|100|Y|N
 BCAL|California BanCorp - Common Stock|S|N|N|100|N|N
 BCAX|Bicara Therapeutics Inc. - Common Stock|G|N|N|100|N|N
 BCBP|BCB Bancorp, Inc. (NJ) - Common Stock|G|N|N|100|N|N
-BCCQ|Bleichroeder Acquisition Corp. III - Class A Ordinary Shares|G|N|N|100|N|N
-BCCQU|Bleichroeder Acquisition Corp. III - Units|G|N|N|100|N|N
-BCCQW|Bleichroeder Acquisition Corp. III - Warrant|G|N|N|100|N|N
 BCDA|BioCardia, Inc. - Common Stock|S|N|D|100|N|N
 BCFN|Baron Financials ETF|G|N|N|100|Y|N
 BCG|Binah Capital Group, Inc. - Common Stock|G|N|N|100|N|N
@@ -776,7 +773,6 @@ BPYPM|Brookfield Property Partners L.P. - 6.25% Class A Cumulative Redeemable Pr
 BPYPN|Brookfield Property Partners L.P. - 5.750% Class A Cumulative Redeemable Perpetual Preferred Units, Series 3|Q|N|N|100|N|N
 BPYPO|Brookfield Property Partners L.P. - 6.375% Class A Cumulative Redeemable Perpetual Preferred Units, Series 2|Q|N|N|100|N|N
 BPYPP|Brookfield Property Partners L.P. - 6.50% Class A Cumulative Redeemable Perpetual Preferred Units|Q|N|N|100|N|N
-BRAG|Bragg Gaming Group Inc. - Common Shares|Q|N|D|100|N|N
 BRAI|Braiin Limited - Common Stock|G|N|N|100|N|N
 BRBI|BRBI BR Partners S.A. - ADSs|S|N|N|100|N|N
 BRCB|Black Rock Coffee Bar, Inc. - Class A Common Stock|G|N|N|100|N|N
@@ -1818,7 +1814,7 @@ FFBC|First Financial Bancorp. - Common Stock|Q|N|N|100|N|N
 FFIN|First Financial Bankshares, Inc. - Common Stock|Q|N|N|100|N|N
 FFIV|F5, Inc. - Common Stock|Q|N|N|40|N|N
 FFM|Fairmount Biotech Opportunities Corp. - Class A Ordinary Shares|S|N|N|100|N|N
-FFR|FF EAI Robotics Ecosystem Inc. - Common Stock|S|N|N|100|N|N
+FFR|FF EAI Robotics Ecosystem Inc. - Common Stock|S|N|D|100|N|N
 FFTT|Masonglory Limited - Class A Ordinary Shares|S|N|N|100|N|N
 FFUT|Fidelity Managed Futures ETF|G|N|N|100|Y|N
 FGBI|First Guaranty Bancshares, Inc. - Common Stock|G|N|N|100|N|N
@@ -2620,6 +2616,9 @@ IPVVW|InterPrivate Investment Partners V, Inc. - Warrants|G|N|N|100|N|N
 IPW|iPower Inc. - Common Stock|S|N|N|100|N|N
 IPWR|Ideal Power Inc. - Common Stock|S|N|N|100|N|N
 IPX|IperionX Limited - American Depositary Share|S|N|N|100|N|N
+IPXX|Inflection Point Mach X Bleichroeder Corp - Class A Ordinary Shares|G|N|N|100|N|N
+IPXXU|Inflection Point Mach X Bleichroeder Corp - Units|G|N|N|100|N|N
+IPXXW|Inflection Point Mach X Bleichroeder Corp - Warrant|G|N|N|100|N|N
 IQ|iQIYI, Inc. - American Depositary Shares|Q|N|D|100|N|N
 IQGR|Astoria International Quality Growth Kings ETF|G|N|N|100|Y|N
 IQMX|IQM Quantum Computers Oyj - American Depositary Shares|Q|N|N|100|N|N
@@ -2781,8 +2780,8 @@ KIDZ|KIDZ AI Inc. - Class B Common Stock|S|N|N|100|N|N
 KIDZW|KIDZ AI Inc. - Warrants|S|N|N|100|N|N
 KINS|Kingstone Companies, Inc - Common Stock|S|N|N|100|N|N
 KIQQ|KraneShares InspereX Nasdaq Dynamic Buffered High Income Index ETF|G|N|N|100|Y|N
-KITT|Nauticus Robotics, Inc. - Common stock|S|N|D|100|N|N
-KITTW|Nauticus Robotics, Inc. - Warrant|S|N|D|100|N|N
+KITT|Nauticus Robotics, Inc. - Common stock|S|N|N|100|N|N
+KITTW|Nauticus Robotics, Inc. - Warrant|S|N|N|100|N|N
 KLAC|KLA Corporation  - Common Stock|Q|N|N|100|N|N
 KLAG|Leverage Shares 2x Long KLAC Daily ETF|G|N|N|100|Y|N
 KLIC|Kulicke and Soffa Industries, Inc. - Common Stock|Q|N|N|100|N|N
@@ -3571,6 +3570,7 @@ OABIW|OmniAb, Inc. - Warrant|S|N|N|100|N|N
 OACC|Oaktree Acquisition Corp. III Life Sciences - Class A Ordinary Share|G|N|N|100|N|N
 OACCU|Oaktree Acquisition Corp. III Life Sciences - Unit|G|N|N|100|N|N
 OACCW|Oaktree Acquisition Corp. III Life Sciences - Warrant|G|N|N|100|N|N
+OAKH|Oak Hill Bio Inc. - Common Stock|S|N|N|100|N|N
 OBA|Oxley Bridge Acquisition Limited - Class A Ordinary Shares|G|N|N|100|N|N
 OBAI|Our Bond, Inc. - Common Stock|G|N|D|100|N|N
 OBAWU|Oxley Bridge Acquisition Limited - Unit|G|N|N|100|N|N
@@ -4031,7 +4031,7 @@ PTRN|Pattern Group Inc. - Series A Common Stock|Q|N|N|100|N|N
 PUBM|PubMatic, Inc. - Class A Common Stock|G|N|N|100|N|N
 PUI|Invesco Dorsey Wright Utilities Momentum ETF|G|N|N|100|Y|N
 PUL|GraniteShares 2x Long P Daily ETF|G|N|N|100|Y|N
-PULM|Pulmatrix, Inc. - Common Stock|S|N|D|100|N|N
+PULM|Pulmatrix, Inc. - Common Stock|S|N|N|100|N|N
 PUR|Defiance Daily Target 2X Long PURR ETF|G|N|N|100|Y|N
 PURR|Hyperliquid Strategies Inc - Common Stock|S|N|N|100|N|N
 PUSA|Powerus Corporation - Common Stock|S|N|N|100|N|N
@@ -4152,7 +4152,6 @@ QXQ|SGI Enhanced Nasdaq-100 ETF|G|N|N|100|Y|N
 QYLD|Global X NASDAQ 100 Covered Call ETF|G|N|N|100|Y|N
 QYLG|Global X Nasdaq 100 Covered Call & Growth ETF|G|N|N|100|Y|N
 RAA|SMI 3Fourteen REAL Asset Allocation ETF|G|N|N|100|Y|N
-RACC|Research Alliance Corporation III - Class A Ordinary Shares|S|N|N|100|N|N
 RACD|Research Alliance Corporation IV - Class A Ordinary Shares|S|N|N|100|N|N
 RACV|Research Alliance Corporation V - Ordinary Shares|S|N|N|100|N|N
 RADD|AB US Research Advanced ETF|G|N|N|100|Y|N
@@ -4813,7 +4812,7 @@ TBCVW|Thunder Bridge Capital Partners V, Ltd. - Warrants|G|N|N|100|N|N
 TBIL|F/m US Treasury 3 Month Bill Fund|G|N|N|100|Y|N
 TBLA|Taboola.com Ltd. - Ordinary Shares|Q|N|N|100|N|N
 TBLD|Thornburg Income Builder Opportunities Trust - Closed End Fund|Q|N|N|100|N|N
-TC|Token Cat Limited - American Depositary Shares|S|N|N|100|N|N
+TC|Token Cat Limited - American Depositary Shares|S|N|D|100|N|N
 TCAN|21Shares Canton Network ETF|G|N|N|100|Y|N
 TCBK|TriCo Bancshares - Common Stock|Q|N|N|100|N|N
 TCBS|Texas Community Bancshares, Inc. - Common Stock|S|N|N|100|N|N
@@ -5178,7 +5177,7 @@ VBCH|Vanguard Target Maturity 2034 Corporate Bond ETF|G|N|N|100|Y|N
 VBCI|Vanguard Target Maturity 2035 Corporate Bond ETF|G|N|N|100|Y|N
 VBCJ|Vanguard Target Maturity 2036 Corporate Bond ETF|G|N|N|100|Y|N
 VBIL|Vanguard 0-3 Month Treasury Bill ETF|G|N|N|100|Y|N
-VBIO|Valion Bio, Inc. - Common stock|S|N|N|100|N|N
+VBIO|Valion Bio, Inc. - Common stock|S|N|D|100|N|N
 VBNB|VanEck BNB ETF|G|N|N|100|Y|N
 VC|Visteon Corporation - Common Stock|Q|N|N|100|N|N
 VCEL|Vericel Corporation - Common Stock|G|N|N|100|N|N
@@ -5586,4 +5585,4 @@ ZYBT|Zhengye Biotechnology Holding Limited - Class A Ordinary Shares|S|N|N|100|N
 ZYME|Zymeworks Inc. - Common Stock|Q|N|N|100|N|N
 ZYMX|JBDI Holdings Limited - Class A Ordinary Shares|S|N|N|100|N|N
 ZYN|PTL LTD - Class A Ordinary Shares|S|N|N|100|N|N
-File Creation Time: 1223202618:01|||||||
+File Creation Time: 1224202618:01|||||||
